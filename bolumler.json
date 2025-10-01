@@ -1,0 +1,4730 @@
+[
+    {
+      "id": 1,
+      "ad": "Adalet (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/adalet-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/adalet-icin-kac-net-gerekir",
+      "maasLink": "/adalet-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 2,
+      "ad": "Ağız ve Diş Sağlığı (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/agiz-ve-dis-sagligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/agiz-ve-dis-sagligi-icin-kac-net-gerekir",
+      "maasLink": "/agiz-ve-dis-sagligi-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 3,
+      "ad": "Anestezi (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/anestezi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/anestezi-icin-kac-net-gerekir",
+      "maasLink": "/anestezi-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 4,
+      "ad": "Çocuk Gelişimi ",
+      "tip": "Lisans",
+      "puanLink": "/cocuk-gelisimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cocuk-gelisimi-icin-kac-net-gerekir",
+      "maasLink": "/cocuk-gelisimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 5,
+      "ad": "Ebelik ",
+      "tip": "Lisans",
+      "puanLink": "/ebelik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ebelik-icin-kac-net-gerekir",
+      "maasLink": "/ebelik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 6,
+      "ad": "Elektrik-Elektronik Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/elektrik-elektronik-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/elektrik-elektronik-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/elektrik-elektronik-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 7,
+      "ad": "İç Mimarlık ",
+      "tip": "Lisans",
+      "puanLink": "/ic-mimarlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ic-mimarlik-icin-kac-net-gerekir",
+      "maasLink": "/ic-mimarlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 8,
+      "ad": "İç Mimarlık ve Çevre Tasarımı ",
+      "tip": "Lisans",
+      "puanLink": "/ic-mimarlik-ve-cevre-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ic-mimarlik-ve-cevre-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/ic-mimarlik-ve-cevre-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 9,
+      "ad": "Moleküler Biyoloji ve Genetik ",
+      "tip": "Lisans",
+      "puanLink": "/molekuler-biyoloji-ve-genetik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/molekuler-biyoloji-ve-genetik-icin-kac-net-gerekir",
+      "maasLink": "/molekuler-biyoloji-ve-genetik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 10,
+      "ad": "İşletme ",
+      "tip": "Lisans",
+      "puanLink": "/isletme-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/isletme-icin-kac-net-gerekir",
+      "maasLink": "/isletme-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 11,
+      "ad": "Özel Eğitim Öğretmenliği ",
+      "tip": "Lisans",
+      "puanLink": "/ozel-egitim-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ozel-egitim-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/ozel-egitim-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 12,
+      "ad": "PDR Rehberlik ve Psikolojik Danışmanlık ",
+      "tip": "Lisans",
+      "puanLink": "/pdr-rehberlik-ve-psikolojik-danismanlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/pdr-rehberlik-ve-psikolojik-danismanlik-icin-kac-net-gerekir",
+      "maasLink": "/rehberlik-ve-psikolojik-danismanlik-pdr-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 13,
+      "ad": "Sınıf Öğretmenliği ",
+      "tip": "Lisans",
+      "puanLink": "/sinif-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sinif-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/sinif-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 14,
+      "ad": "Sosyoloji ",
+      "tip": "Lisans",
+      "puanLink": "/sosyoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sosyoloji-icin-kac-net-gerekir",
+      "maasLink": "/sosyoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 15,
+      "ad": "Tarih ",
+      "tip": "Lisans",
+      "puanLink": "/tarih-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarih-icin-kac-net-gerekir",
+      "maasLink": "/tarih-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 16,
+      "ad": "Türkçe Öğretmenliği ",
+      "tip": "Lisans",
+      "puanLink": "/turkce-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/turkce-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/turkce-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 17,
+      "ad": "Uçak Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/ucak-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ucak-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/ucak-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 18,
+      "ad": "Veterinerlik ",
+      "tip": "Lisans",
+      "puanLink": "/veterinerlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/veterinerlik-icin-kac-net-gerekir",
+      "maasLink": "/veterinerlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 19,
+      "ad": "Yönetim Bilişim Sistemleri ",
+      "tip": "Lisans",
+      "puanLink": "/yonetim-bilisim-sistemleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yonetim-bilisim-sistemleri-icin-kac-net-gerekir",
+      "maasLink": "/yonetim-bilisim-sistemleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 20,
+      "ad": "Tıbbi Dokümantasyon ve Sekreterlik (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/tibbi-dokumantasyon-ve-sekreterlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tibbi-dokumantasyon-ve-sekreterlik-icin-kac-net-gerekir",
+      "maasLink": "/tibbi-dokumantasyon-ve-sekreterlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 21,
+      "ad": "Mekatronik Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/mekatronik-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/mekatronik-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/mekatronik-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 22,
+      "ad": "Yapay Zeka Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/yapay-zeka-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yapay-zeka-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/yapay-zeka-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 23,
+      "ad": "Gastronomi ve Mutfak Sanatları ",
+      "tip": "Lisans",
+      "puanLink": "/gastronomi-ve-mutfak-sanatlari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gastronomi-ve-mutfak-sanatlari-icin-kac-net-gerekir",
+      "maasLink": "/gastronomi-ve-mutfak-sanatlari-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 24,
+      "ad": "Kimya Bölümü ",
+      "tip": "Lisans",
+      "puanLink": "/kimya-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kimya-icin-kac-net-gerekir",
+      "maasLink": "/kimya-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 25,
+      "ad": "Endüstriyel Tasarım ",
+      "tip": "Lisans",
+      "puanLink": "/endustriyel-tasarim-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/endustriyel-tasarim-icin-kac-net-gerekir",
+      "maasLink": "/endustriyel-tasarim-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 26,
+      "ad": "İktisat ",
+      "tip": "Lisans",
+      "puanLink": "/iktisat-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/iktisat-icin-kac-net-gerekir",
+      "maasLink": "/iktisat-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 27,
+      "ad": "Hemşirelik ",
+      "tip": "Lisans",
+      "puanLink": "/hemsirelik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/hemsirelik-icin-kac-net-gerekir",
+      "maasLink": "/hemsirelik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 28,
+      "ad": "Matematik Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/matematik-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/matematik-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/matematik-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 29,
+      "ad": "Siyaset Bilimi ve Kamu Yönetimi ",
+      "tip": "Lisans",
+      "puanLink": "/siyaset-bilimi-ve-kamu-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/siyaset-bilimi-ve-kamu-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/siyaset-bilimi-ve-kamu-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 30,
+      "ad": "Ekonomi ",
+      "tip": "Lisans",
+      "puanLink": "/ekonomi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ekonomi-icin-kac-net-gerekir",
+      "maasLink": "/ekonomi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 31,
+      "ad": "Gıda Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/gida-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gida-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/gida-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 32,
+      "ad": "Metalurji ve Malzeme Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/metalurji-ve-malzeme-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/metalurji-ve-malzeme-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/metalurji-ve-malzeme-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 33,
+      "ad": "Havacılık ve Uzay Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/havacilik-ve-uzay-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/havacilik-ve-uzay-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/havacilik-ve-uzay-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 34,
+      "ad": "İlk ve Acil Yardım (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/ilk-ve-acil-yardim-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ilk-ve-acil-yardim-icin-kac-net-gerekir",
+      "maasLink": "/ilk-ve-acil-yardim-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 35,
+      "ad": "Siyaset Bilimi ve Uluslararası İlişkiler ",
+      "tip": "Lisans",
+      "puanLink": "/siyaset-bilimi-ve-uluslararasi-iliskiler-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/siyaset-bilimi-ve-uluslararasi-iliskiler-icin-kac-net-gerekir",
+      "maasLink": "/siyaset-bilimi-ve-uluslararasi-iliskiler-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 36,
+      "ad": "Beslenme ve Diyetetik ",
+      "tip": "Lisans",
+      "puanLink": "/beslenme-ve-diyetetik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/beslenme-ve-diyetetik-icin-kac-net-gerekir",
+      "maasLink": "/beslenme-ve-diyetetik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 37,
+      "ad": "Tıbbi Görüntüleme Teknikleri (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/tibbi-goruntuleme-teknikleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tibbi-goruntuleme-teknikleri-icin-kac-net-gerekir",
+      "maasLink": "/tibbi-goruntuleme-teknikleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 38,
+      "ad": "İlahiyat ",
+      "tip": "Lisans",
+      "puanLink": "/ilahiyat-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ilahiyat-icin-kac-net-gerekir",
+      "maasLink": "/ilahiyat-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 39,
+      "ad": "Uzay Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/uzay-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uzay-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/uzay-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 40,
+      "ad": "Peyzaj Mimarlığı ",
+      "tip": "Lisans",
+      "puanLink": "/peyzaj-mimarligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/peyzaj-mimarligi-icin-kac-net-gerekir",
+      "maasLink": "/peyzaj-mimarligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 41,
+      "ad": "Bilişim Sistemleri ve Teknolojileri ",
+      "tip": "Lisans",
+      "puanLink": "/bilisim-sistemleri-ve-teknolojileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilisim-sistemleri-ve-teknolojileri-icin-kac-net-gerekir",
+      "maasLink": "/bilisim-sistemleri-ve-teknolojileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 42,
+      "ad": "İngilizce Öğretmenliği ",
+      "tip": "Lisans",
+      "puanLink": "/ingilizce-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ingilizce-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/ingilizce-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 43,
+      "ad": "Çevre Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/cevre-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cevre-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/cevre-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 44,
+      "ad": "Havacılık Yönetimi ",
+      "tip": "Lisans",
+      "puanLink": "/havacilik-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/havacilik-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/havacilik-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 45,
+      "ad": "Fizik Bölümü ",
+      "tip": "Lisans",
+      "puanLink": "/fizik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fizik-icin-kac-net-gerekir",
+      "maasLink": "/fizik-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 46,
+      "ad": "Finans ve Bankacılık ",
+      "tip": "Lisans",
+      "puanLink": "/finans-ve-bankacilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/finans-ve-bankacilik-icin-kac-net-gerekir",
+      "maasLink": "/finans-ve-bankacilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 47,
+      "ad": "Biyomedikal Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/biyomedikal-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/biyomedikal-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/biyomedikal-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 48,
+      "ad": "Biyoloji Bölümü ",
+      "tip": "Lisans",
+      "puanLink": "/biyoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/biyoloji-icin-kac-net-gerekir",
+      "maasLink": "/biyoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 49,
+      "ad": "Diş Hekimliği",
+      "tip": "Lisans",
+      "puanLink": "/dis-hekimligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/dis-hekimligi-icin-kac-net-gerekir",
+      "maasLink": "/dis-hekimligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 50,
+      "ad": "Eczacılık ",
+      "tip": "Lisans",
+      "puanLink": "/eczacilik-fakultesi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/eczacilik-fakultesi-icin-kac-net-gerekir",
+      "maasLink": "/eczacilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 51,
+      "ad": "Endüstri Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/endustri-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/endustri-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/endustri-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 52,
+      "ad": "Hukuk Fakültesi ",
+      "tip": "Lisans",
+      "puanLink": "/hukuk-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/hukuk-fakultesi-icin-kac-net-gerekir",
+      "maasLink": "/hukuk-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 53,
+      "ad": "Mimarlık ",
+      "tip": "Lisans",
+      "puanLink": "/mimarlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/mimarlik-icin-kac-net-gerekir",
+      "maasLink": "/mimarlik-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 54,
+      "ad": "Bilgisayar Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/bilgisayar-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilgisayar-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/bilgisayar-muhendisligi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 55,
+      "ad": "Yazılım Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/yazilim-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yazilim-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/yazilim-muhendisligi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 56,
+      "ad": "Tıp Fakültesi ",
+      "tip": "Lisans",
+      "puanLink": "/tip-fakultesi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tip-fakultesi-icin-kac-net-gerekir",
+      "maasLink": "/tip-fakultesi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 57,
+      "ad": "Psikoloji Bölümü ",
+      "tip": "Lisans",
+      "puanLink": "/psikoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/psikoloji-icin-kac-net-gerekir",
+      "maasLink": "/psikoloji-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 58,
+      "ad": "Fizik Öğretmenliği ",
+      "tip": "Lisans",
+      "puanLink": "/fizik-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fizik-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/fizik-ogretmenligi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 59,
+      "ad": "Kimya Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/kimya-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kimya-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/kimya-muhendisligi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 60,
+      "ad": "Kimya Öğretmenliği ",
+      "tip": "Lisans",
+      "puanLink": "/kimya-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kimya-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/kimya-ogretmenligi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 61,
+      "ad": "Jeofizik Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/jeofizik-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/jeofizik-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/jeofizik-muhendisligi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 62,
+      "ad": "Fizik Mühendisliği ",
+      "tip": "Lisans",
+      "puanLink": "/fizik-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fizik-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/fizik-muhendisligi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 63,
+      "ad": "Acil Durum ve Afet Yönetimi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/acil-durum-afet-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/acil-durum-ve-afet-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/acil-durum-ve-afet-yonetimi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 64,
+      "ad": "Acil Yardım ve Afet Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/acil-yardim-afet-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/acil-yardim-ve-afet-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/acil-yardim-ve-afet-yonetimi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 65,
+      "ad": "Açık Deniz Sondaj Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/acik-deniz-sondaj-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/acik-deniz-sondaj-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/acik-deniz-sondaj-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 66,
+      "ad": "Açık Deniz Tabanı Uygulamaları Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/acik-deniz-tabani-uygulamalari-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/acik-deniz-tabani-uygulamalari-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/acik-deniz-tabani-uygulamalari-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 67,
+      "ad": "Adli Bilimler",
+      "tip": "Lisans",
+      "puanLink": "/adli-bilimler-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/adli-bilimler-icin-kac-net-gerekir",
+      "maasLink": "/adli-bilimler-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 68,
+      "ad": "Adli Bilişim Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/adli-bilisim-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/adli-bilisim-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/adli-bilisim-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 69,
+      "ad": "Ağaç İşleri Endüstri Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/agac-isleri-endustri-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/agac-isleri-endustri-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/agac-isleri-endustri-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 70,
+      "ad": "Aile ve Tüketici Bilimleri",
+      "tip": "Lisans",
+      "puanLink": "/aile-tuketici-bilimleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/aile-ve-tuketici-bilimleri-icin-kac-net-gerekir",
+      "maasLink": "/aile-ve-tuketici-bilimleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 71,
+      "ad": "Aktüerya Bilimleri",
+      "tip": "Lisans",
+      "puanLink": "/aktuerya-bilimleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/aktuerya-bilimleri-icin-kac-net-gerekir",
+      "maasLink": "/aktuerya-bilimleri-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 72,
+      "ad": "Alman Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/alman-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/alman-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/alman-dili-ve-edebiyati-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 73,
+      "ad": "Almanca Mütercim ve Tercümanlık",
+      "tip": "Lisans",
+      "puanLink": "/almanca-mutercim-tercumanlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/almanca-mutercim-ve-tercumanlik-icin-kac-net-gerekir",
+      "maasLink": "/almanca-mutercim-ve-tercumanlik-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 74,
+      "ad": "Almanca Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/almanca-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/almanca-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/almanca-ogretmenligi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 75,
+      "ad": "Alternatif Enerji Kaynakları Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/alternatif-enerji-kaynaklari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/alternatif-enerji-kaynaklari-icin-kac-net-gerekir",
+      "maasLink": "/alternatif-enerji-kaynaklari-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 76,
+      "ad": "Ambalaj Tasarımı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/ambalaj-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ambalaj-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/ambalaj-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 77,
+      "ad": "Ameliyathane Hizmetleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/amaliyathane-hizmetleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ameliyathane-hizmetleri-icin-kac-net-gerekir",
+      "maasLink": "/ameliyathane-hizmetleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 78,
+      "ad": "Amerikan Kültürü ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/amerikan-kulturu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/amerikan-kulturu-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/amerikan-kulturu-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 79,
+      "ad": "Antrenörlük Eğitimi",
+      "tip": "Lisans",
+      "puanLink": "/antrenorluk-egitimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/antrenorluk-egitimi-icin-kac-net-gerekir",
+      "maasLink": "/antrenorluk-egitimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 80,
+      "ad": "Antropoloji",
+      "tip": "Lisans",
+      "puanLink": "/antropoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/antropoloji-icin-kac-net-gerekir",
+      "maasLink": "/antropoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 81,
+      "ad": "Arap Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/arap-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/arap-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/arap-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 82,
+      "ad": "Arapça Mütercim ve Tercümanlık",
+      "tip": "Lisans",
+      "puanLink": "/arapca-mutercim-ve-tercumanlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/arapca-mutercim-ve-tercumanlik-icin-kac-net-gerekir",
+      "maasLink": "/arapca-mutercim-ve-tercumanlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 83,
+      "ad": "Arapça Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/arapca-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/arapca-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/arapca-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 84,
+      "ad": "Arıcılık",
+      "tip": "Onlisans",
+      "puanLink": "/aricilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/aricilik-icin-kac-net-gerekir",
+      "maasLink": "/aricilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 85,
+      "ad": "Arkeoloji",
+      "tip": "Lisans",
+      "puanLink": "/arkeoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/arkeoloji-icin-kac-net-gerekir",
+      "maasLink": "/arkeoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 86,
+      "ad": "Arkeoloji ve Sanat Tarihi",
+      "tip": "Lisans",
+      "puanLink": "/arkeoloji-ve-sanat-tarihi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/arkeoloji-ve-sanat-tarihi-icin-kac-net-gerekir",
+      "maasLink": "/arkeoloji-ve-sanat-tarihi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 87,
+      "ad": "Arnavut Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/arnavut-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/arnavut-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/arnavut-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 88,
+      "ad": "Astronomi ve Uzay Bilimleri",
+      "tip": "Lisans",
+      "puanLink": "/astronomi-ve-uzay-bilimleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/astronomi-ve-uzay-bilimleri-icin-kac-net-gerekir",
+      "maasLink": "/astronomi-ve-uzay-bilimleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 89,
+      "ad": "Aşçılık (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/ascilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ascilik-icin-kac-net-gerekir",
+      "maasLink": "/ascilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 90,
+      "ad": "Atçılık ve Antrenörlüğü (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/atcilik-ve-antrenorlugu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/atcilik-ve-antrenorlugu-icin-kac-net-gerekir",
+      "maasLink": "/atcilik-ve-antrenorlugu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 91,
+      "ad": "Atık Yönetimi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/atik-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/atik-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/atik-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 92,
+      "ad": "Avcılık ve Yaban Hayatı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/avcilik-ve-yaban-hayati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/avcilik-ve-yaban-hayati-icin-kac-net-gerekir",
+      "maasLink": "/avcilik-ve-yaban-hayati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 93,
+      "ad": "Ayakkabı Tasarım ve Üretimi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/ayakkabi-tasarim-ve-uretimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ayakkabi-tasarim-ve-uretimi-icin-kac-net-gerekir",
+      "maasLink": "/ayakkabi-tasarim-ve-uretimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 94,
+      "ad": "Azerbaycan Türkçesi ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/azerbaycan-turkcesi-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/azerbaycan-turkcesi-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/azerbaycan-turkcesi-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 95,
+      "ad": "Bağcılık (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/bagcilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bagcilik-icin-kac-net-gerekir",
+      "maasLink": "/bagcilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 96,
+      "ad": "Bağcılık ve Bağ Ürünleri Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/bagcilik-bag-urunleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bagcilik-ve-bag-urunleri-icin-kac-net-gerekir",
+      "maasLink": "/bagcilik-ve-bag-urunleri-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 97,
+      "ad": "Bahçe Bitkileri",
+      "tip": "Lisans",
+      "puanLink": "/bahce-bitkileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bahce-bitkileri-icin-kac-net-gerekir",
+      "maasLink": "/bahce-bitkileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 98,
+      "ad": "Bahçe Tarımı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/bahce-tarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bahce-tarimi-icin-kac-net-gerekir",
+      "maasLink": "/bahce-tarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 99,
+      "ad": "Balıkçılık Teknolojisi Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/balikcilik-teknolojisi-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/balikcilik-teknolojisi-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/balikcilik-teknolojisi-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 100,
+      "ad": "Bankacılık",
+      "tip": "Lisans",
+      "puanLink": "/bankacilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bankacilik-icin-kac-net-gerekir",
+      "maasLink": "/bankacilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 101,
+      "ad": "Bankacılık ve Finans",
+      "tip": "Lisans",
+      "puanLink": "/bankacilik-ve-finans-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bankacilik-ve-finans-icin-kac-net-gerekir",
+      "maasLink": "/bankacilik-ve-finans-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 102,
+      "ad": "Bankacılık ve Sigortacılık",
+      "tip": "Lisans",
+      "puanLink": "/bankacilik-ve-sigortacilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bankacilik-ve-sigortacilik-icin-kac-net-gerekir",
+      "maasLink": "/bankacilik-ve-sigortacilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 103,
+      "ad": "Basım Teknolojileri",
+      "tip": "Lisans",
+      "puanLink": "/basim-teknolojileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/basim-teknolojileri-icin-kac-net-gerekir",
+      "maasLink": "/basim-teknolojileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 104,
+      "ad": "Basım ve Yayım Teknolojileri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/basim-ve-yayim-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/basim-ve-yayim-icin-kac-net-gerekir",
+      "maasLink": "/basim-ve-yayim-teknolojileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 105,
+      "ad": "Basın ve Yayın",
+      "tip": "Lisans",
+      "puanLink": "/basin-ve-yayin-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/basin-ve-yayin-icin-kac-net-gerekir",
+      "maasLink": "/basin-ve-yayin-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 106,
+      "ad": "Batı Dilleri",
+      "tip": "Lisans",
+      "puanLink": "/bati-dilleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bati-dilleri-icin-kac-net-gerekir",
+      "maasLink": "/bati-dilleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 107,
+      "ad": "Beden Eğitimi ve Spor Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/beden-egitimi-ve-spor-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/beden-egitimi-ve-spor-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/beden-egitimi-ve-spor-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 108,
+      "ad": "Bıçakçılık ve El Aletleri Üretim Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/bicakcilik-ve-el-aletleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bicakcilik-ve-el-aletleri-icin-kac-net-gerekir",
+      "maasLink": "/bicakcilik-ve-el-aletleri-uretim-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 109,
+      "ad": "Bilgi Güvenliği Teknolojisi",
+      "tip": "Lisans",
+      "puanLink": "/bilgi-guvenligi-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilgi-guvenligi-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/bilgi-guvenligi-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 110,
+      "ad": "Bilgi ve Belge Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/bilgi-ve-belge-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilgi-ve-belge-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/bilgi-ve-belge-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 111,
+      "ad": "Bilgi Yönetimi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/bilgi-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilgi-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/bilgi-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 112,
+      "ad": "Bilgisayar Bilimleri",
+      "tip": "Lisans",
+      "puanLink": "/bilgisayar-bilimleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilgisayar-bilimleri-icin-kac-net-gerekir",
+      "maasLink": "/bilgisayar-bilimleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 113,
+      "ad": "Bilgisayar Destekli Tasarım ve Animasyon (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/bilgisayar-destekli-tasarim-ve-animasyon-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilgisayar-destekli-tasarim-ve-animasyon-icin-kac-net-gerekir",
+      "maasLink": "/bilgisayar-destekli-tasarim-ve-animasyon-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 114,
+      "ad": "Bilgisayar Operatörlüğü (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/bilgisayar-operatorlugu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilgisayar-operatorlugu-icin-kac-net-gerekir",
+      "maasLink": "/bilgisayar-operatorlugu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 115,
+      "ad": "Bilgisayar Programcılığı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/bilgisayar-programciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilgisayar-programciligi-icin-kac-net-gerekir",
+      "maasLink": "/bilgisayar-programciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 116,
+      "ad": "Bilgisayar Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/bilgisayar-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilgisayar-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/bilgisayar-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 117,
+      "ad": "Bilgisayar Teknolojisi ve Bilişim Sistemleri",
+      "tip": "Lisans",
+      "puanLink": "/bilgisayar-teknolojisi-ve-bilisim-sistemleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilgisayar-teknolojisi-ve-bilisim-sistemleri-icin-kac-net-gerekir",
+      "maasLink": "/bilgisayar-teknolojisi-ve-bilisim-sistemleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 118,
+      "ad": "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/bilgisayar-ve-ogretim-teknolojileri-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilgisayar-ve-ogretim-teknolojileri-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/bilgisayar-ve-ogretim-teknolojileri-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 119,
+      "ad": "Bilim Tarihi",
+      "tip": "Lisans",
+      "puanLink": "/bilim-tarihi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilim-tarihi-icin-kac-net-gerekir",
+      "maasLink": "/bilim-tarihi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 120,
+      "ad": "Bilişim Güvenliği Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/bilisim-guvenligi-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilisim-guvenligi-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/bilisim-guvenligi-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 121,
+      "ad": "Bilişim Sistemleri Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/bilisim-sistemleri-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bilisim-sistemleri-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/bilisim-sistemleri-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 122,
+      "ad": "Bitki Koruma",
+      "tip": "Lisans",
+      "puanLink": "/bitki-koruma-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bitki-koruma-icin-kac-net-gerekir",
+      "maasLink": "/bitki-koruma-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 123,
+      "ad": "Bitkisel Üretim ve Teknolojileri",
+      "tip": "Lisans",
+      "puanLink": "/bitkisel-uretim-ve-teknolojileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bitkisel-uretim-ve-teknolojileri-icin-kac-net-gerekir",
+      "maasLink": "/bitkisel-uretim-ve-teknolojileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 124,
+      "ad": "Biyokimya",
+      "tip": "Lisans",
+      "puanLink": "/biyokimya-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/biyokimya-icin-kac-net-gerekir",
+      "maasLink": "/biyokimya-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 125,
+      "ad": "Biyokimya ",
+      "tip": "Lisans",
+      "puanLink": "/biyoloji-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/biyoloji-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/biyoloji-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 126,
+      "ad": "Biyomedikal Cihaz Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/biyomedikal-cihaz-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/biyomedikal-cihaz-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/biyomedikal-cihaz-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 127,
+      "ad": "Biyomühendislik",
+      "tip": "Lisans",
+      "puanLink": "/biyomuhendislik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/biyomuhendislik-icin-kac-net-gerekir",
+      "maasLink": "/biyomuhendislik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 128,
+      "ad": "Biyosistem Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/biyosistem-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/biyosistem-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/biyosistem-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 129,
+      "ad": "Biyoteknoloji",
+      "tip": "Lisans",
+      "puanLink": "/biyoteknoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/biyoteknoloji-icin-kac-net-gerekir",
+      "maasLink": "/biyoteknoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 130,
+      "ad": "Boşnak Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/bosnak-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bosnak-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/bosnak-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 131,
+      "ad": "Boya Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/boya-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/boya-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/boya-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 132,
+      "ad": "Bulgar Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/bulgar-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bulgar-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/bulgar-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 133,
+      "ad": "Bulgarca Mütercim ve Tercümanlık",
+      "tip": "Lisans",
+      "puanLink": "/bulgarca-mutercim-ve-tercumanlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/bulgarca-mutercim-ve-tercumanlik-icin-kac-net-gerekir",
+      "maasLink": "/bulgarca-mutercim-ve-tercumanlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 134,
+      "ad": "Büro Yönetimi ve Yönetici Asistanlığı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/buro-yonetimi-ve-yonetici-asistanligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/buro-yonetimi-ve-yonetici-asistanligi-icin-kac-net-gerekir",
+      "maasLink": "/buro-yonetimi-ve-yonetici-asistanligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 135,
+      "ad": "Cevher Hazırlama Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/cevher-hazirlama-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cevher-hazirlama-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/cevher-hazirlama-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 136,
+      "ad": "Ceza İnfaz ve Güvenlik Hizmetleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/ceza-infaz-ve-guvenlik-hizmetleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ceza-infaz-ve-guvenlik-hizmetleri-icin-kac-net-gerekir",
+      "maasLink": "/ceza-infaz-ve-guvenlik-hizmetleri-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 137,
+      "ad": "CNC Programlama ve Operatörlüğü (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/cnc-programlama-ve-operatorlugu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cnc-programlama-ve-operatorlugu-icin-kac-net-gerekir",
+      "maasLink": "/cnc-programlama-ve-operatorlugu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 138,
+      "ad": "Coğrafi Bilgi Sistemleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/cografi-bilgi-sistemleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cografi-bilgi-sistemleri-icin-kac-net-gerekir",
+      "maasLink": "/cografi-bilgi-sistemleri-cbs-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 139,
+      "ad": "Coğrafya Bölümü",
+      "tip": "Lisans",
+      "puanLink": "/cografya-bolumu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cografya-bolumu-icin-kac-net-gerekir",
+      "maasLink": "/cografya-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 140,
+      "ad": "Coğrafya Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/cografya-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cografya-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/cografya-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 141,
+      "ad": "Çağdaş Türk Lehçeleri ve Edebiyatları",
+      "tip": "Lisans",
+      "puanLink": "/cagdas-turk-lehceleri-ve-edebiyatlari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cagdas-turk-lehceleri-ve-edebiyatlari-icin-kac-net-gerekir",
+      "maasLink": "/cagdas-turk-lehceleri-ve-edebiyatlari-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 142,
+      "ad": "Çağdaş Yunan Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/cagdas-yunan-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cagdas-yunan-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/cagdas-yunan-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 143,
+      "ad": "Çağrı Merkezi Hizmetleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/cagri-merkezi-hizmetleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cagri-merkezi-hizmetleri-icin-kac-net-gerekir",
+      "maasLink": "/cagri-merkezi-hizmetleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 144,
+      "ad": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+      "tip": "Lisans",
+      "puanLink": "/calisma-ekonomisi-ve-endustri-iliskileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/calisma-ekonomisi-ve-endustri-iliskileri-icin-kac-net-gerekir",
+      "maasLink": "/calisma-ekonomisi-ve-endustri-iliskileri-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 145,
+      "ad": "Çay Tarımı ve İşleme Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/cay-tarimi-ve-isleme-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cay-tarimi-ve-isleme-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/cay-tarimi-ve-isleme-teknolojisi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 146,
+      "ad": "Çerkez Dili ve Kültürü",
+      "tip": "Lisans",
+      "puanLink": "/cerkez-dili-ve-kulturu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cerkez-dili-ve-kulturu-icin-kac-net-gerekir",
+      "maasLink": "/cerkez-dili-ve-kulturu-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 147,
+      "ad": "Çeviribilimi",
+      "tip": "Lisans",
+      "puanLink": "/ceviribilim-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ceviribilimi-icin-kac-net-gerekir",
+      "maasLink": "/ceviribilimi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 148,
+      "ad": "Çevre Koruma ve Kontrol (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/cevre-koruma-ve-kontrol-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cevre-koruma-ve-kontrol-icin-kac-net-gerekir",
+      "maasLink": "/cevre-koruma-ve-kontrol-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 149,
+      "ad": "Çevre Sağlığı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/cevre-sagligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cevre-sagligi-icin-kac-net-gerekir",
+      "maasLink": "/cevre-sagligi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 150,
+      "ad": "Çevre Temizliği ve Denetimi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/cevre-temizligi-ve-denetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cevre-temizligi-ve-denetimi-icin-kac-net-gerekir",
+      "maasLink": "/cevre-temizligi-ve-denetimi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 151,
+      "ad": "Çim Alan Tesisi ve Yönetimi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/cim-alan-tesisi-ve-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cim-alan-tesisi-ve-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/cim-alan-tesisi-ve-yonetimi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 152,
+      "ad": "Çin Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/cin-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cin-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/cin-dili-ve-edebiyati-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 153,
+      "ad": "Çince Mütercim ve Tercümanlık",
+      "tip": "Lisans",
+      "puanLink": "/cince-mutercim-ve-tercumanlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cince-mutercim-ve-tercumanlik-icin-kac-net-gerekir",
+      "maasLink": "/cince-mutercim-ve-tercumanlik-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 154,
+      "ad": "Çini Sanatı ve Tasarımı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/cini-sanati-ve-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cini-sanati-ve-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/cini-sanati-ve-tasarimi-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 155,
+      "ad": "Çizgi Film ve Animasyon",
+      "tip": "Lisans",
+      "puanLink": "/cizgi-film-ve-animasyon-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cizgi-film-ve-animasyon-icin-kac-net-gerekir",
+      "maasLink": "/cizgi-film-ve-animasyon-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 156,
+      "ad": "Çocuk Koruma ve Bakım Hizmetleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/cocuk-koruma-ve-bakim-hizmetleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cocuk-koruma-ve-bakim-hizmetleri-icin-kac-net-gerekir",
+      "maasLink": "/cocuk-koruma-ve-bakim-hizmetleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 157,
+      "ad": "Çok Boyutlu Modelleme ve Animasyon (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/cok-boyutlu-modelleme-ve-animasyon-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/cok-boyutlu-modelleme-ve-animasyon-icin-kac-net-gerekir",
+      "maasLink": "/cok-boyutlu-modelleme-ve-animasyon-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 158,
+      "ad": "Deniz Brokerliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/deniz-brokerligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/deniz-brokerligi-icin-kac-net-gerekir",
+      "maasLink": "/deniz-brokerligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 159,
+      "ad": "deniz ulaştırma işletme mühendisliği\ndeniz ulaştırma işletme mühendisliği \n",
+      "tip": "Lisans",
+      "puanLink": "/deniz-ulastirma-isletme-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/deniz-ulastirma-isletme-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/deniz-ulastirma-isletme-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 160,
+      "ad": "Deniz Ulaştırma ve İşletme (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/deniz-ulastirma-ve-isletme-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/deniz-ulastirma-ve-isletme-icin-kac-net-gerekir",
+      "maasLink": "/deniz-ulastirma-ve-isletme-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 161,
+      "ad": "Deniz ve Liman İşletmeciliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/deniz-ve-liman-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/deniz-ve-liman-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/deniz-ve-liman-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 162,
+      "ad": "Denizcilik İşletmeleri Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/denizcilik-isletmeleri-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/denizcilik-isletmeleri-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/denizcilik-isletmeleri-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 163,
+      "ad": "Deri Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/deri-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/deri-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/deri-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 164,
+      "ad": "Deri Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/deri-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/deri-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/deri-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 165,
+      "ad": "Dezenfeksiyon, Sterilizasyon ve Antisepsi Teknikerliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/dezenfeksiyon-sterilizasyon-ve-antisepsi-teknikerligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/dezenfeksiyon-sterilizasyon-ve-antisepsi-teknikerligi-icin-kac-net-gerekir",
+      "maasLink": "/dezenfeksiyon-sterilizasyon-ve-antisepsi-teknikerligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 166,
+      "ad": "Dış Ticaret",
+      "tip": "Onlisans",
+      "puanLink": "/dis-ticaret-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/dis-ticaret-icin-kac-net-gerekir",
+      "maasLink": "/dis-ticaret-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 167,
+      "ad": "Dijital Fabrika Teknolojileri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/dijital-fabrika-teknolojileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/dijital-fabrika-teknolojileri-icin-kac-net-gerekir",
+      "maasLink": "/dijital-fabrika-teknolojileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 168,
+      "ad": "Dijital Oyun Tasarımı",
+      "tip": "Lisans",
+      "puanLink": "/dijital-oyun-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/dijital-oyun-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/dijital-oyun-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 169,
+      "ad": "Dil ve Konuşma Terapisi",
+      "tip": "Lisans",
+      "puanLink": "/dil-ve-konusma-terapisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/dil-ve-konusma-terapisi-icin-kac-net-gerekir",
+      "maasLink": "/dil-ve-konusma-terapisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 170,
+      "ad": "Dilbilimi",
+      "tip": "Lisans",
+      "puanLink": "/dilbilimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/dilbilimi-icin-kac-net-gerekir",
+      "maasLink": "/dilbilimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 171,
+      "ad": "Diş Protez Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/dis-protez-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/dis-protez-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/dis-protez-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 172,
+      "ad": "Diyaliz (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/diyaliz-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/diyaliz-icin-kac-net-gerekir",
+      "maasLink": "/diyaliz-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 173,
+      "ad": "Doğal Yapı Taşları Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/dogal-yapi-taslari-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/dogal-yapi-taslari-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/dogal-yapi-taslari-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 174,
+      "ad": "Doğalgaz ve Tesisatı Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/dogalgaz-ve-tesisati-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/dogalgaz-ve-tesisati-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/dogalgaz-ve-tesisati-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 175,
+      "ad": "Doğu Dilleri",
+      "tip": "Lisans",
+      "puanLink": "/dogu-dilleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/dogu-dilleri-icin-kac-net-gerekir",
+      "maasLink": "/dogu-dilleri-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 176,
+      "ad": "Döküm (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/dokum-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/dokum-icin-kac-net-gerekir",
+      "maasLink": "/dokum-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 177,
+      "ad": "Eczane Hizmetleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/eczane-hizmetleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/eczane-hizmetleri-icin-kac-net-gerekir",
+      "maasLink": "/eczane-hizmetleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 178,
+      "ad": " ",
+      "tip": "Lisans",
+      "puanLink": "/egzersiz-ve-spor-bilimleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/egzersiz-ve-spor-bilimleri-icin-kac-net-gerekir",
+      "maasLink": "/egzersiz-ve-spor-bilimleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 179,
+      "ad": "Ekonometri",
+      "tip": "Lisans",
+      "puanLink": "/ekonometri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ekonometri-icin-kac-net-gerekir",
+      "maasLink": "/ekonometri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 180,
+      "ad": "Ekonomi ve Finans",
+      "tip": "Lisans",
+      "puanLink": "/ekonomi-ve-finans-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ekonomi-ve-finans-icin-kac-net-gerekir",
+      "maasLink": "/ekonomi-ve-finans-nedir-ne-is-yapar-maasi"
+    },
+    {
+      "id": 181,
+      "ad": "El Sanatları",
+      "tip": "Lisans",
+      "puanLink": "/el-sanatlari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/el-sanatlari-icin-kac-net-gerekir",
+      "maasLink": "/el-sanatlari-nedir-ne-is-yapar-maasi"
+    },
+    {
+      "id": 182,
+      "ad": "Elektrik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/elektrik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/elektrik-icin-kac-net-gerekir",
+      "maasLink": "/elektrik-bolumu-nedir-ne-is-yapar-maasi"
+    },
+    {
+      "id": 183,
+      "ad": "Elektrik Enerjisi Üretim, İletim ve Dağıtımı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/elektrik-enerjisi-uretim-iletim-ve-dagitimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/elektrik-enerjisi-uretim-iletim-ve-dagitimi-icin-kac-net-gerekir",
+      "maasLink": "/elektrik-enerjisi-uretim-iletim-ve-dagitimi-nedir-ne-is-yapar-maasi"
+    },
+    {
+      "id": 184,
+      "ad": "Elektrik Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/elektrik-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/elektrik-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/elektrik-muhendisligi-nedir-ne-is-yapar-maasi"
+    },
+    {
+      "id": 185,
+      "ad": "Elektrikli Cihaz Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/elektrikli-cihaz-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/elektrikli-cihaz-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/elektrikli-cihaz-teknolojisi-nedir-ne-is-yapar-maasi"
+    },
+    {
+      "id": 186,
+      "ad": "Elektronik Haberleşme teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/elektronik-haberlesme-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/elektronik-haberlesme-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/elektronik-haberlesme-teknolojisi-nedir-ne-is-yapar-maasi"
+    },
+    {
+      "id": 187,
+      "ad": "Elektronik Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/elektronik-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/elektronik-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/elektronik-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 188,
+      "ad": "Elektronik Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/elektronik-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/elektronik-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/elektronik-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 189,
+      "ad": "Elektronik Ticaret ve Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/elektronik-ticaret-ve-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/elektronik-ticaret-ve-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/elektronik-ticaret-ve-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 190,
+      "ad": "Elektronik ve Haberleşme Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/elektronik-ve-haberlesme-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/elektronik-ve-haberlesme-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/elektronik-ve-haberlesme-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 191,
+      "ad": "Elektronörofizyoloji (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/elektronorofizyoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/elektronorofizyoloji-icin-kac-net-gerekir",
+      "maasLink": "/elektronorofizyoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 192,
+      "ad": "Emlak ve Emlak Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/emlak-ve-emlak-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/emlak-ve-emlak-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/emlak-ve-emlak-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 193,
+      "ad": "Emlak Yönetimi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/emlak-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/emlak-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/emlak-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 194,
+      "ad": "Endüstri Ürünleri Tasarımı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/endustri-urunleri-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/endustri-urunleri-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/endustri-urunleri-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 195,
+      "ad": "Endüstriyel Cam ve Seramik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/endustriyel-cam-ve-seramik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/endustriyel-cam-ve-seramik-icin-kac-net-gerekir",
+      "maasLink": "/endustriyel-cam-ve-seramik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 196,
+      "ad": "Endüstriyel Hammaddeler İşleme Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/endustriyel-hammaddeler-isleme-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/endustriyel-hammaddeler-isleme-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/endustriyel-hammaddeler-isleme-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 197,
+      "ad": "Endüstriyel Kalıpçılık (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/endustriyel-kalipcilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/endustriyel-kalipcilik-icin-kac-net-gerekir",
+      "maasLink": "/endustriyel-kalipcilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 198,
+      "ad": "Endüstriyel Tasarım Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/endustriyel-tasarim-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/endustriyel-tasarim-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/endustriyel-tasarim-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 199,
+      "ad": "Enerji Bilimi ve Teknolojileri",
+      "tip": "Lisans",
+      "puanLink": "/enerji-bilimi-ve-teknolojileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/enerji-bilimi-ve-teknolojileri-icin-kac-net-gerekir",
+      "maasLink": "/enerji-bilimi-ve-teknolojileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 200,
+      "ad": "Enerji Sistemleri Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/enerji-sistemleri-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/enerji-sistemleri-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/enerji-sistemleri-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 201,
+      "ad": "Enerji Tesisleri İşletmeciliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/enerji-tesisleri-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/enerji-tesisleri-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/enerji-tesisleri-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 202,
+      "ad": "Enerji Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/enerji-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/enerji-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/enerji-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 203,
+      "ad": "Engelli Bakımı ve Rehabilitasyon (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/engelli-bakimi-ve-rehabilitasyon-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/engelli-bakimi-ve-rehabilitasyon-icin-kac-net-gerekir",
+      "maasLink": "/engelli-bakimi-ve-rehabilitasyon-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 204,
+      "ad": "Engelliler İçin Gölge Öğreticilik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/engelliler-icin-golge-ogreticilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/engelliler-icin-golge-ogreticilik-icin-kac-net-gerekir",
+      "maasLink": "/engelliler-icin-golge-ogreticilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 205,
+      "ad": "Ergoterapi",
+      "tip": "Lisans",
+      "puanLink": "/ergoterapi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ergoterapi-icin-kac-net-gerekir",
+      "maasLink": "/ergoterapi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 206,
+      "ad": "Ermeni Dili ve Kültürü",
+      "tip": "Lisans",
+      "puanLink": "/ermeni-dili-ve-kulturu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ermeni-dili-ve-kulturu-icin-kac-net-gerekir",
+      "maasLink": "/ermeni-dili-ve-kulturu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 207,
+      "ad": "Eser Koruma (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/eser-koruma-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/eser-koruma-icin-kac-net-gerekir",
+      "maasLink": "/eser-koruma-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 208,
+      "ad": "Eski Yunan Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/eski-yunan-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/eski-yunan-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/eski-yunan-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 209,
+      "ad": "Et ve Ürünleri Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/et-ve-urunleri-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/et-ve-urunleri-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/et-ve-urunleri-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 210,
+      "ad": "E-Ticaret ve Pazarlama (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/e-ticaret-ve-pazarlama-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/e-ticaret-ve-pazarlama-icin-kac-net-gerekir",
+      "maasLink": "/e-ticaret-ve-pazarlama-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 211,
+      "ad": "Evde Hasta Bakımı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/evde-hasta-bakimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/evde-hasta-bakimi-icin-kac-net-gerekir",
+      "maasLink": "/evde-hasta-bakimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 212,
+      "ad": "Fars Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/fars-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fars-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/fars-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 213,
+      "ad": "Farsça Mütercim ve Tercümanlık",
+      "tip": "Lisans",
+      "puanLink": "/farsca-mutercim-ve-tercumanlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/farsca-mutercim-ve-tercumanlik-icin-kac-net-gerekir",
+      "maasLink": "/farsca-mutercim-tercumanlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 214,
+      "ad": "Felsefe",
+      "tip": "Lisans",
+      "puanLink": "/felsefe-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/felsefe-icin-kac-net-gerekir",
+      "maasLink": "/felsefe-bolumu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 215,
+      "ad": "Felsefe Grubu Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/felsefe-grubu-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/felsefe-grubu-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/felsefe-grubu-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 216,
+      "ad": "Fen Bilgisi Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/fen-bilgisi-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fen-bilgisi-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/fen-bilgisi-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 217,
+      "ad": "Fındık Eksperliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/findik-eksperligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/findik-eksperligi-icin-kac-net-gerekir",
+      "maasLink": "/findik-eksperligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 218,
+      "ad": "Fidan Yetiştiriciliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/fidan-yetistiriciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fidan-yetistiriciligi-icin-kac-net-gerekir",
+      "maasLink": "/fidan-yetistiriciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 219,
+      "ad": "Film Tasarımı ve Yazarlığı",
+      "tip": "Lisans",
+      "puanLink": "/film-tasarimi-ve-yazarligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/film-tasarimi-ve-yazarligi-icin-kac-net-gerekir",
+      "maasLink": "/film-tasarimi-ve-yazarligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 220,
+      "ad": "Film Tasarımı ve Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/film-tasarimi-ve-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/film-tasarimi-ve-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/film-tasarimi-ve-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 221,
+      "ad": "Film Tasarımı ve Yönetmenliği",
+      "tip": "Lisans",
+      "puanLink": "/film-tasarimi-ve-yonetmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/film-tasarimi-ve-yonetmenligi-icin-kac-net-gerekir",
+      "maasLink": "/film-tasarimi-ve-yonetmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 222,
+      "ad": "Fizyoterapi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/fizyoterapi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fizyoterapi-icin-kac-net-gerekir",
+      "maasLink": "/fizyoterapi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 223,
+      "ad": "Fizyoterapi ve Rehabilitasyon",
+      "tip": "Lisans",
+      "puanLink": "/fizyoterapi-ve-rehabilitasyon-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fizyoterapi-ve-rehabilitasyon-icin-kac-net-gerekir",
+      "maasLink": "/fizyoterapi-ve-rehabilitasyon-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 224,
+      "ad": "Fotoğraf",
+      "tip": "Lisans",
+      "puanLink": "/fotograf-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fotograf-icin-kac-net-gerekir",
+      "maasLink": "/fotograf-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 225,
+      "ad": "Fotoğraf ve Video",
+      "tip": "Lisans",
+      "puanLink": "/fotograf-ve-video-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fotograf-ve-video-icin-kac-net-gerekir",
+      "maasLink": "/fotograf-ve-video-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 226,
+      "ad": "Fotoğrafçılık ve Kameramanlık (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/fotografcilik-ve-kameramanlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fotografcilik-ve-kameramanlik-icin-kac-net-gerekir",
+      "maasLink": "/fotografcilik-ve-kameramanlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 227,
+      "ad": "Fotonik",
+      "tip": "Lisans",
+      "puanLink": "/fotonik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fotonik-icin-kac-net-gerekir",
+      "maasLink": "/fotonik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 228,
+      "ad": "Fransız Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/fransiz-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fransiz-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/fransiz-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 229,
+      "ad": "Fransızca Mütercim ve Tercümanlık",
+      "tip": "Lisans",
+      "puanLink": "/fransizca-mutercim-ve-tercumanlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fransizca-mutercim-ve-tercumanlik-icin-kac-net-gerekir",
+      "maasLink": "/fransizca-mutercim-ve-tercumanlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 230,
+      "ad": "Fransızca Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/fransizca-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/fransizca-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/fransizca-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 231,
+      "ad": "Gayrimenkul Geliştirme ve Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/gayrimenkul-gelistirme-ve-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gayrimenkul-gelistirme-ve-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/gayrimenkul-gelistirme-ve-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 232,
+      "ad": "Gazetecilik",
+      "tip": "Lisans",
+      "puanLink": "/gazetecilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gazetecilik-icin-kac-net-gerekir",
+      "maasLink": "/gazetecilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 233,
+      "ad": "Geleneksel El Sanatları (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/geleneksel-el-sanatlari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/geleneksel-el-sanatlari-icin-kac-net-gerekir",
+      "maasLink": "/geleneksel-el-sanatlari-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 234,
+      "ad": "Geleneksel Tekstillerin Korunması ve Restorasyonu (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/geleneksel-tekstillerin-korunmasi-ve-restorasyonu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/geleneksel-tekstillerin-korunmasi-ve-restorasyonu-icin-kac-net-gerekir",
+      "maasLink": "/geleneksel-tekstillerin-korunmasi-ve-restorasyonu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 235,
+      "ad": "Geleneksel Türk Sanatları",
+      "tip": "Lisans",
+      "puanLink": "/geleneksel-turk-sanatlari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/geleneksel-turk-sanatlari-icin-kac-net-gerekir",
+      "maasLink": "/geleneksel-turk-sanatlari-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 236,
+      "ad": "Gemi İnşaatı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/gemi-insaati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gemi-insaati-icin-kac-net-gerekir",
+      "maasLink": "/gemi-insaati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 237,
+      "ad": "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/gemi-insaati-ve-gemi-makineleri-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gemi-insaati-ve-gemi-makineleri-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/gemi-insaati-ve-gemi-makineleri-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 238,
+      "ad": "Gemi Makineleri İşletme Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/gemi-makineleri-isletme-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gemi-makineleri-isletme-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/gemi-makineleri-isletme-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 239,
+      "ad": "Gemi Makineleri İşletmeciliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/gemi-makineleri-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gemi-makineleri-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/gemi-makineleri-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 240,
+      "ad": "Gemi ve Deniz Teknolojisi Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/gemi-ve-deniz-teknolojisi-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gemi-ve-deniz-teknolojisi-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/gemi-ve-deniz-teknolojisi-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 241,
+      "ad": "Gemi ve Yat Tasarımı",
+      "tip": "Lisans",
+      "puanLink": "/gemi-ve-yat-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gemi-ve-yat-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/gemi-ve-yat-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 242,
+      "ad": "Genetik ve Biyomühendislik",
+      "tip": "Lisans",
+      "puanLink": "/genetik-ve-biyomuhendislik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/genetik-ve-biyomuhendislik-icin-kac-net-gerekir",
+      "maasLink": "/genetik-ve-biyomuhendislik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 243,
+      "ad": "Geomatik Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/geomatik-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/geomatik-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/geomatik-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 244,
+      "ad": "Geoteknik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/geoteknik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/geoteknik-icin-kac-net-gerekir",
+      "maasLink": "/geoteknik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 245,
+      "ad": "Gerontoloji",
+      "tip": "Lisans",
+      "puanLink": "/gerontoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gerontoloji-icin-kac-net-gerekir",
+      "maasLink": "/gerontoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 246,
+      "ad": "Gıda Kalite Kontrolü ve Analizi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/gida-kalite-kontrolu-ve-analizi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gida-kalite-kontrolu-ve-analizi-icin-kac-net-gerekir",
+      "maasLink": "/gida-kalite-kontrolu-ve-analiz-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 247,
+      "ad": "Gıda Teknolojisi",
+      "tip": "Lisans",
+      "puanLink": "/gida-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gida-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/gida-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 248,
+      "ad": "Girişimcilik",
+      "tip": "Lisans",
+      "puanLink": "/girisimcilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/girisimcilik-icin-kac-net-gerekir",
+      "maasLink": "/girisimcilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 249,
+      "ad": "Giyim Üretim Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/giyim-uretim-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/giyim-uretim-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/giyim-uretim-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 250,
+      "ad": "Görsel İletişim (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/gorsel-iletisim-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gorsel-iletisim-icin-kac-net-gerekir",
+      "maasLink": "/gorsel-iletisim-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 251,
+      "ad": "Görsel İletişim Tasarımı",
+      "tip": "Lisans",
+      "puanLink": "/gorsel-iletisim-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gorsel-iletisim-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/gorsel-iletisim-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 252,
+      "ad": "Görsel Sanatlar",
+      "tip": "Lisans",
+      "puanLink": "/gorsel-sanatlar-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gorsel-sanatlar-icin-kac-net-gerekir",
+      "maasLink": "/gorsel-sanatlar-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 253,
+      "ad": "Görsel Sanatlar ve İletişim Tasarımı",
+      "tip": "Lisans",
+      "puanLink": "/gorsel-sanatlar-ve-iletisim-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gorsel-sanatlar-ve-iletisim-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/gorsel-sanatlar-ve-iletisim-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 254,
+      "ad": "Grafik",
+      "tip": "Lisans",
+      "puanLink": "/grafik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/grafik-icin-kac-net-gerekir",
+      "maasLink": "/grafik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 255,
+      "ad": "Grafik Sanatlar",
+      "tip": "Lisans",
+      "puanLink": "/grafik-sanatlar-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/grafik-sanatlar-icin-kac-net-gerekir",
+      "maasLink": "/grafik-sanatlar-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 256,
+      "ad": "Grafik Tasarımı",
+      "tip": "Lisans",
+      "puanLink": "/grafik-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/grafik-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/grafik-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 257,
+      "ad": "Gümrük İşletme",
+      "tip": "Lisans",
+      "puanLink": "/gumruk-isletme-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gumruk-isletme-icin-kac-net-gerekir",
+      "maasLink": "/gumruk-isletme-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 258,
+      "ad": "Gürcü Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/gurcu-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/gurcu-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/gurcu-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 259,
+      "ad": "Halıcılık ve Kilimcilik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/halicilik-ve-kilimcilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/halicilik-ve-kilimcilik-icin-kac-net-gerekir",
+      "maasLink": "/halicilik-ve-kilimcilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 260,
+      "ad": "Halkbilimi",
+      "tip": "Lisans",
+      "puanLink": "/halkbilimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/halkbilimi-icin-kac-net-gerekir",
+      "maasLink": "/halkbilimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 261,
+      "ad": "Halkla İlişkiler ve Reklamcılık",
+      "tip": "Lisans",
+      "puanLink": "/halkla-iliskiler-ve-reklamcilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/halkla-iliskiler-ve-reklamcilik-icin-kac-net-gerekir",
+      "maasLink": "/halkla-iliskiler-ve-reklamcilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 262,
+      "ad": "Halkla İlişkiler ve Tanıtım",
+      "tip": "Lisans",
+      "puanLink": "/halkla-iliskiler-ve-tanitim-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/halkla-iliskiler-ve-tanitim-icin-kac-net-gerekir",
+      "maasLink": "/halkla-iliskiler-ve-tanitim-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 263,
+      "ad": "Harita Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/harita-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/harita-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/harita-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 264,
+      "ad": "Harita ve Kadastro (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/harita-ve-kadastro-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/harita-ve-kadastro-icin-kac-net-gerekir",
+      "maasLink": "/harita-ve-kadastro-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 265,
+      "ad": "Hasta Bakımı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/hasta-bakimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/hasta-bakimi-icin-kac-net-gerekir",
+      "maasLink": "/hasta-bakimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 266,
+      "ad": "Hava Lojistiği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/hava-lojistigi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/hava-lojistigi-icin-kac-net-gerekir",
+      "maasLink": "/hava-lojistigi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 267,
+      "ad": "Havacılık Elektrik ve Elektroniği",
+      "tip": "Lisans",
+      "puanLink": "/havacilik-elektrik-ve-elektronigi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/havacilik-elektrik-ve-elektronigi-icin-kac-net-gerekir",
+      "maasLink": "/havacilik-elektrik-ve-elektronigi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 268,
+      "ad": "Hayvansal Üretim ve Teknolojileri",
+      "tip": "Lisans",
+      "puanLink": "/hayvansal-uretim-ve-teknolojileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/hayvansal-uretim-ve-teknolojileri-icin-kac-net-gerekir",
+      "maasLink": "/hayvansal-uretim-ve-teknolojileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 269,
+      "ad": "Hemşirelik",
+      "tip": "Lisans",
+      "puanLink": "/hemsirelik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/hemsirelik-icin-kac-net-gerekir",
+      "maasLink": "/hemsirelik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 270,
+      "ad": "Hibrid ve Elektrikli Taşıtlar Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/hibrid-ve-elektrikli-tasitlar-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/hibrid-ve-elektrikli-tasitlar-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/hibrid-ve-elektrikli-tasitlar-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 271,
+      "ad": "Hidrojeoloji Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/hidrojeoloji-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/hidrojeoloji-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/hidrojeoloji-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 272,
+      "ad": "Hindoloji",
+      "tip": "Lisans",
+      "puanLink": "/hindoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/hindoloji-icin-kac-net-gerekir",
+      "maasLink": "/hindoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 273,
+      "ad": "Hititoloji",
+      "tip": "Lisans",
+      "puanLink": "/hititoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/hititoloji-icin-kac-net-gerekir",
+      "maasLink": "/hititoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 274,
+      "ad": "Hukuk Büro Yönetimi ve Sekreterliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/hukuk-buro-yonetimi-ve-sekreterligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/hukuk-buro-yonetimi-ve-sekreterligi-icin-kac-net-gerekir",
+      "maasLink": "/hukuk-buro-yonetimi-ve-sekreterligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 275,
+      "ad": "Hungaroloji",
+      "tip": "Lisans",
+      "puanLink": "/hungaroloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/hungaroloji-icin-kac-net-gerekir",
+      "maasLink": "/hungaroloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 276,
+      "ad": "İbrani Dili ve Kültürü",
+      "tip": "Lisans",
+      "puanLink": "/ibrani-dili-ve-kulturu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ibrani-dili-ve-kulturu-icin-kac-net-gerekir",
+      "maasLink": "/ibrani-dili-ve-kulturu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 277,
+      "ad": "İç Mekan Tasarımı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/ic-mekan-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ic-mekan-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/ic-mekan-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 278,
+      "ad": "İklimlendirme ve Soğutma Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/iklimlendirme-ve-sogutma-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/iklimlendirme-ve-sogutma-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/iklimlendirme-ve-sogutma-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 279,
+      "ad": "İkram Hizmetleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/ikram-hizmetleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ikram-hizmetleri-icin-kac-net-gerekir",
+      "maasLink": "/ikram-hizmetleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 280,
+      "ad": "İktisadi ve İdari Bilimler Programları",
+      "tip": "Lisans",
+      "puanLink": "/iktisadi-ve-idari-bilimler-programlari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/iktisadi-ve-idari-bilimler-programlari-icin-kac-net-gerekir",
+      "maasLink": "/iktisadi-ve-idari-bilimler-programlari-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 281,
+      "ad": "İletişim",
+      "tip": "Lisans",
+      "puanLink": "/iletisim-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/iletisim-icin-kac-net-gerekir",
+      "maasLink": "/iletisim-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 282,
+      "ad": "İletişim Bilimleri",
+      "tip": "Lisans",
+      "puanLink": "/iletisim-bilimleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/iletisim-bilimleri-icin-kac-net-gerekir",
+      "maasLink": "/iletisim-bilimleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 283,
+      "ad": "İletişim Sanatları",
+      "tip": "Lisans",
+      "puanLink": "/iletisim-sanatlari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/iletisim-sanatlari-icin-kac-net-gerekir",
+      "maasLink": "/iletisim-sanatlari-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 284,
+      "ad": "İletişim Tasarımı ve Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/iletisim-tasarimi-ve-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/iletisim-tasarimi-ve-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/iletisim-tasarimi-ve-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 285,
+      "ad": "İletişim ve Tasarımı",
+      "tip": "Lisans",
+      "puanLink": "/iletisim-ve-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/iletisim-ve-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/iletisim-ve-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 286,
+      "ad": "İlköğretim Matematik Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/ilkogretim-matematik-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ilkogretim-matematik-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/ilkogretim-matematik-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 287,
+      "ad": "İmalat Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/imalat-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/imalat-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/imalat-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 288,
+      "ad": "İngiliz Dilbilimi",
+      "tip": "Lisans",
+      "puanLink": "/ingiliz-dilbilimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ingiliz-dilbilimi-icin-kac-net-gerekir",
+      "maasLink": "/ingiliz-dilbilimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 289,
+      "ad": "İngiliz Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/ingiliz-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ingiliz-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/ingiliz-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 290,
+      "ad": "İngilizce Mütercim ve Tercümanlık",
+      "tip": "Lisans",
+      "puanLink": "/ingilizce-mutercim-ve-tercumanlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ingilizce-mutercim-ve-tercumanlik-icin-kac-net-gerekir",
+      "maasLink": "/ingilizce-mutercim-ve-tercumanlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 291,
+      "ad": "İngilizce, Fransızca Mütercim ve Tercümanlık",
+      "tip": "Lisans",
+      "puanLink": "/ingilizce-fransizca-mutercim-ve-tercumanlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ingilizce-fransizca-mutercim-ve-tercumanlik-icin-kac-net-gerekir",
+      "maasLink": "/ingilizce-fransizca-mutercim-ve-tercumanlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 292,
+      "ad": "İnsan Kaynakları Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/insan-kaynaklari-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/insan-kaynaklari-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/insan-kaynaklari-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 293,
+      "ad": "İnsansız Hava Aracı Teknolojisi ve Operatörlüğü (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/insansiz-hava-araci-teknolojisi-ve-operatorlugu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/insansiz-hava-araci-teknolojisi-ve-operatorlugu-icin-kac-net-gerekir",
+      "maasLink": "/insansiz-hava-araci-teknolojisi-ve-operatorlugu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 294,
+      "ad": "İnşaat Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/insaat-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/insaat-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/insaat-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 295,
+      "ad": "İnşaat Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/insaat-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/insaat-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/insaat-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 296,
+      "ad": "İnternet ve Ağ Teknolojileri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/internet-ve-ag-teknolojileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/internet-ve-ag-teknolojileri-icin-kac-net-gerekir",
+      "maasLink": "/internet-ve-ag-teknolojileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 297,
+      "ad": "İslam Bilimleri",
+      "tip": "Lisans",
+      "puanLink": "/islam-bilimleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/islam-bilimleri-icin-kac-net-gerekir",
+      "maasLink": "/islam-bilimleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 298,
+      "ad": "İslam İktisadı ve Finans",
+      "tip": "Lisans",
+      "puanLink": "/islam-iktisadi-ve-finans-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/islam-iktisadi-ve-finans-icin-kac-net-gerekir",
+      "maasLink": "/islam-iktisadi-ve-finans-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 299,
+      "ad": "İslami İlimler",
+      "tip": "Lisans",
+      "puanLink": "/islami-ilimler-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/islami-ilimler-icin-kac-net-gerekir",
+      "maasLink": "/islami-ilimler-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 300,
+      "ad": "İspanyol Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/ispanyol-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ispanyol-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/ispanyol-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 301,
+      "ad": "İstatistik",
+      "tip": "Lisans",
+      "puanLink": "/istatistik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/istatistik-icin-kac-net-gerekir",
+      "maasLink": "/istatistik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 302,
+      "ad": "İstatistik ve Bilgisayar Bilimleri",
+      "tip": "Lisans",
+      "puanLink": "/istatistik-ve-bilgisayar-bilimleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/istatistik-ve-bilgisayar-bilimleri-icin-kac-net-gerekir",
+      "maasLink": "/istatistik-ve-bilgisayar-bilimleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 303,
+      "ad": "İş Makineleri Operatörlüğü (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/is-makineleri-operatorlugu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/is-makineleri-operatorlugu-icin-kac-net-gerekir",
+      "maasLink": "/is-makineleri-operatorlugu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 304,
+      "ad": "İş Sağlığı ve Güvenliği",
+      "tip": "Lisans",
+      "puanLink": "/is-sagligi-ve-guvenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/is-sagligi-ve-guvenligi-icin-kac-net-gerekir",
+      "maasLink": "/is-sagligi-ve-guvenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 305,
+      "ad": "İş Sağlığı ve Güvenliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/is-sagligi-ve-guvenligi-2-yillik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/is-sagligi-ve-guvenligi-icin-kac-net-gerekir-2-yillik",
+      "maasLink": "/is-sagligi-ve-guvenligi-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 306,
+      "ad": "İş ve Uğraşı Terapisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/is-ve-ugrasi-terapisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/is-ve-ugrasi-terapisi-icin-kac-net-gerekir",
+      "maasLink": "/is-ve-ugrasi-terapisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 307,
+      "ad": "İşletme Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/isletme-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/isletme-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/isletme-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 308,
+      "ad": "İşletme Yönetimi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/isletme-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/isletme-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/isletme-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 309,
+      "ad": "İtalyan Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/italyan-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/italyan-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/italyan-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 310,
+      "ad": "Japon Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/japon-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/japon-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/japon-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 311,
+      "ad": "Japonca Mütercim ve Tercümanlık",
+      "tip": "Lisans",
+      "puanLink": "/japonca-mutercim-ve-tercumanlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/japonca-mutercim-ve-tercumanlik-icin-kac-net-gerekir",
+      "maasLink": "/japonca-mutercim-ve-tercumanlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 312,
+      "ad": "Japonca Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/japonca-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/japonca-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/japonca-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 313,
+      "ad": "Jeoloji Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/jeoloji-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/jeoloji-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/jeoloji-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 314,
+      "ad": "Kamu Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/kamu-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kamu-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/kamu-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 315,
+      "ad": "Kanatlı Hayvan Yetiştiriciliği",
+      "tip": "Lisans",
+      "puanLink": "/kanatli-hayvan-yetistiriciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kanatli-hayvan-yetistiriciligi-icin-kac-net-gerekir",
+      "maasLink": "/kanatli-hayvan-yetistiriciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 316,
+      "ad": "Karşılaştırmalı Edebiyat",
+      "tip": "Lisans",
+      "puanLink": "/karsilastirmali-edebiyat-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/karsilastirmali-edebiyat-icin-kac-net-gerekir",
+      "maasLink": "/karsilastirmali-edebiyat-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 317,
+      "ad": "Kaynak Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/kaynak-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kaynak-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/kaynak-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 318,
+      "ad": "Kenevir Dokuma Tezgahtarlığı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/kenevir-dokuma-tezgahtarligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kenevir-dokuma-tezgahtarligi-icin-kac-net-gerekir",
+      "maasLink": "/kenevir-dokuma-tezgahtarligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 319,
+      "ad": "Kentsel Tasarım ve Peyzaj Mimarlığı",
+      "tip": "Lisans",
+      "puanLink": "/kentsel-tasarim-ve-peyzaj-mimarligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kentsel-tasarim-ve-peyzaj-mimarligi-icin-kac-net-gerekir",
+      "maasLink": "/kentsel-tasarim-ve-peyzaj-mimarligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 320,
+      "ad": "Kimya Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/kimya-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kimya-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/kimya-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 321,
+      "ad": "Kimya-Biyoloji Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/kimya-biyoloji-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kimya-biyoloji-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/kimya-biyoloji-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 322,
+      "ad": "Klasik Arkeoloji",
+      "tip": "Lisans",
+      "puanLink": "/klasik-arkeoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/klasik-arkeoloji-icin-kac-net-gerekir",
+      "maasLink": "/klasik-arkeoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 323,
+      "ad": "Kontrol ve Otomasyon Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/kontrol-ve-otomasyon-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kontrol-ve-otomasyon-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/kontrol-ve-otomasyon-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 324,
+      "ad": "Kontrol ve Otomasyon Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/kontrol-ve-otomasyon-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kontrol-ve-otomasyon-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/kontrol-ve-otomasyon-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 325,
+      "ad": "Kooperatifçilik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/kooperatifcilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kooperatifcilik-icin-kac-net-gerekir",
+      "maasLink": "/kooperatifcilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 326,
+      "ad": "Kore Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/kore-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kore-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/kore-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 327,
+      "ad": "Kozmetik Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/kozmetik-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kozmetik-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/kozmetik-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 328,
+      "ad": "Kurgu, Ses ve Görüntü Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/kurgu-ses-ve-goruntu-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kurgu-ses-ve-goruntu-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/kurgu-ses-ve-goruntu-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 329,
+      "ad": "Kuyumculuk ve Mücevher Tasarımı",
+      "tip": "Lisans",
+      "puanLink": "/kuyumculuk-ve-mucevher-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kuyumculuk-ve-mucevher-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/kuyumculuk-ve-mucevher-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 330,
+      "ad": "Kuyumculuk ve Takı Tasarımı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/kuyumculuk-ve-taki-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kuyumculuk-ve-taki-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/kuyumculuk-ve-taki-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 331,
+      "ad": "Kültür Varlıklarını Koruma ve Onarım",
+      "tip": "Lisans",
+      "puanLink": "/kultur-varliklarini-koruma-ve-onarim-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kultur-varliklarini-koruma-ve-onarim-icin-kac-net-gerekir",
+      "maasLink": "/kultur-varliklarini-koruma-ve-onarim-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 332,
+      "ad": "Kültür ve İletişim Bilimleri",
+      "tip": "Lisans",
+      "puanLink": "/kultur-ve-iletisim-bilimleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kultur-ve-iletisim-bilimleri-icin-kac-net-gerekir",
+      "maasLink": "/kultur-ve-iletisim-bilimleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 333,
+      "ad": "Kültürel Miras ve Turizm (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/kulturel-miras-ve-turizm-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kulturel-miras-ve-turizm-icin-kac-net-gerekir",
+      "maasLink": "/kulturel-miras-ve-turizm-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 334,
+      "ad": "Kümes Hayvanları Yetiştiriciliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/kumes-hayvanlari-yetistiriciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kumes-hayvanlari-yetistiriciligi-icin-kac-net-gerekir",
+      "maasLink": "/kumes-hayvanlari-yetistiriciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 335,
+      "ad": "Küresel Siyaset ve Uluslararası İlişkiler",
+      "tip": "Lisans",
+      "puanLink": "/kuresel-siyaset-ve-uluslararasi-iliskiler-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kuresel-siyaset-ve-uluslararasi-iliskiler-icin-kac-net-gerekir",
+      "maasLink": "/kuresel-siyaset-ve-uluslararasi-iliskiler-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 336,
+      "ad": "Kürt Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/kurt-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/kurt-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/kurt-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 337,
+      "ad": "Laborant ve Veteriner Sağlık (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/laborant-ve-veteriner-saglik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/laborant-ve-veteriner-saglik-icin-kac-net-gerekir",
+      "maasLink": "/laborant-ve-veteriner-saglik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 338,
+      "ad": "Laboratuvar Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/laboratuvar-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/laboratuvar-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/laboratuvar-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 339,
+      "ad": "Latin Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/latin-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/latin-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/latin-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 340,
+      "ad": "Leh Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/leh-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/leh-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/leh-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 341,
+      "ad": "Lojistik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/lojistik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/lojistik-icin-kac-net-gerekir",
+      "maasLink": "/lojistik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 342,
+      "ad": "Lojistik Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/lojistik-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/lojistik-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/lojistik-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 343,
+      "ad": "Maden Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/maden-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/maden-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/maden-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 344,
+      "ad": "Madencilik Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/madencilik-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/madencilik-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/madencilik-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 345,
+      "ad": "Makine (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/makine-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/makine-icin-kac-net-gerekir",
+      "maasLink": "/makine-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 346,
+      "ad": "Makine Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/makine-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/makine-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/makine-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 347,
+      "ad": "Makine, Resim ve Konstrüksiyonu (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/makine-resim-ve-konstruksiyonu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/makine-resim-ve-konstruksiyonu-icin-kac-net-gerekir",
+      "maasLink": "/makine-resim-ve-konstruksiyonu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 348,
+      "ad": "Maliye",
+      "tip": "Lisans",
+      "puanLink": "/maliye-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/maliye-icin-kac-net-gerekir",
+      "maasLink": "/maliye-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 349,
+      "ad": "Malzeme Bilimi ve Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/malzeme-bilimi-ve-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/malzeme-bilimi-ve-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/malzeme-bilimi-ve-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 350,
+      "ad": "Malzeme Bilimi ve Nanoteknoloji Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/malzeme-bilimi-ve-nanoteknoloji-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/malzeme-bilimi-ve-nanoteknoloji-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/malzeme-bilimi-ve-nanoteknoloji-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 351,
+      "ad": "Malzeme Bilimi ve Teknolojileri",
+      "tip": "Lisans",
+      "puanLink": "/malzeme-bilimi-ve-teknolojileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/malzeme-bilimi-ve-teknolojileri-icin-kac-net-gerekir",
+      "maasLink": "/malzeme-bilimi-ve-teknolojileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 352,
+      "ad": "Mantarcılık (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/mantarcilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/mantarcilik-icin-kac-net-gerekir",
+      "maasLink": "/mantarcilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 353,
+      "ad": "Marina ve Yat İşletmeciliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/marina-ve-yat-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/marina-ve-yat-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/marina-ve-yat-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 354,
+      "ad": "Matematik",
+      "tip": "Lisans",
+      "puanLink": "/matematik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/matematik-icin-kac-net-gerekir",
+      "maasLink": "/matematik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 355,
+      "ad": "Matematik Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/matematik-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/matematik-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/matematik-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 356,
+      "ad": "Matematik ve Bilgisayar Bilimleri",
+      "tip": "Lisans",
+      "puanLink": "/matematik-ve-bilgisayar-bilimleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/matematik-ve-bilgisayar-bilimleri-icin-kac-net-gerekir",
+      "maasLink": "/matematik-ve-bilgisayar-bilimleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 357,
+      "ad": "Medya ve Görsel Sanatlar",
+      "tip": "Lisans",
+      "puanLink": "/medya-ve-gorsel-sanatlar-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/medya-ve-gorsel-sanatlar-icin-kac-net-gerekir",
+      "maasLink": "/medya-ve-gorsel-sanatlar-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 358,
+      "ad": "Medya ve İletişim",
+      "tip": "Lisans",
+      "puanLink": "/medya-ve-iletisim-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/medya-ve-iletisim-icin-kac-net-gerekir",
+      "maasLink": "/medya-ve-iletisim-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 359,
+      "ad": "Medya ve İletişim (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/medya-ve-iletisim-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/medya-ve-iletisim-icin-kac-net-gerekir",
+      "maasLink": "/medya-ve-iletisim-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 360,
+      "ad": "Mekatronik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/mekatronik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/mekatronik-icin-kac-net-gerekir",
+      "maasLink": "/mekatronik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 361,
+      "ad": "Mekatronik Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/mekatronik-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/mekatronik-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/mekatronik-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 362,
+      "ad": "Menkul Kıymetler ve Sermaye Piyasası (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/menkul-kiymetler-ve-sermaye-piyasasi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/menkul-kiymetler-ve-sermaye-piyasasi-icin-kac-net-gerekir",
+      "maasLink": "/menkul-kiymetler-ve-sermaye-piyasasi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 363,
+      "ad": "Mermer Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/mermer-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/mermer-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/mermer-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 364,
+      "ad": "Metalurji (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/metalurji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/metalurji-icin-kac-net-gerekir",
+      "maasLink": "/metalurji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 365,
+      "ad": "Meteoroloji Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/meteoroloji-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/meteoroloji-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/meteoroloji-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 366,
+      "ad": "Meyve ve Sebze İşleme Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/meyve-ve-sebze-isleme-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/meyve-ve-sebze-isleme-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/meyve-ve-sebze-isleme-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 367,
+      "ad": "Mimari Dekoratif Sanatlar (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/mimari-dekoratif-sanatlar-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/mimari-dekoratif-sanatlar-icin-kac-net-gerekir",
+      "maasLink": "/mimari-dekoratif-sanatlar-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 368,
+      "ad": "Mimari Restorasyon (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/mimari-restorasyon-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/mimari-restorasyon-icin-kac-net-gerekir",
+      "maasLink": "/mimari-restorasyon-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 369,
+      "ad": "Mobil Teknolojileri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/mobil-teknolojileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/mobil-teknolojileri-icin-kac-net-gerekir",
+      "maasLink": "/mobil-teknolojileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 370,
+      "ad": "Mobilya ve Dekorasyon (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/mobilya-ve-dekorasyon-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/mobilya-ve-dekorasyon-icin-kac-net-gerekir",
+      "maasLink": "/mobilya-ve-dekorasyon-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 371,
+      "ad": "Moda Tasarımı",
+      "tip": "Lisans",
+      "puanLink": "/moda-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/moda-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/moda-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 372,
+      "ad": "Moda Yönetimi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/moda-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/moda-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/moda-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 373,
+      "ad": "Moleküler Biyoteknoloji",
+      "tip": "Lisans",
+      "puanLink": "/molekuler-biyoteknoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/molekuler-biyoteknoloji-icin-kac-net-gerekir",
+      "maasLink": "/molekuler-biyoteknoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 374,
+      "ad": "Muhasebe ve Finans Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/muhasebe-ve-finans-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/muhasebe-ve-finans-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/muhasebe-ve-finans-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 375,
+      "ad": "Muhasebe ve Vergi Uygulamaları (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/muhasebe-ve-vergi-uygulamalari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/muhasebe-ve-vergi-uygulamalari-icin-kac-net-gerekir",
+      "maasLink": "/muhasebe-ve-vergi-uygulamalari-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 376,
+      "ad": "Mühendislik Programları",
+      "tip": "Lisans",
+      "puanLink": "/muhendislik-programlari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/muhendislik-programlari-icin-kac-net-gerekir",
+      "maasLink": "/muhendislik-programlari-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 377,
+      "ad": "Mühendislik ve Doğa Bilimleri",
+      "tip": "Lisans",
+      "puanLink": "/muhendislik-ve-doga-bilimleri-programlari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/muhendislik-ve-doga-bilimleri-programlari-icin-kac-net-gerekir",
+      "maasLink": "/muhendislik-ve-doga-bilimleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 378,
+      "ad": "Mütercim-Tercümanlık",
+      "tip": "Lisans",
+      "puanLink": "/mutercim-tercumanlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/mutercim-tercumanlik-icin-kac-net-gerekir",
+      "maasLink": "/mutercim-tercumanlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 379,
+      "ad": "Müzecilik",
+      "tip": "Lisans",
+      "puanLink": "/muzecilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/muzecilik-icin-kac-net-gerekir",
+      "maasLink": "/muzecilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 380,
+      "ad": "Nanobilim ve Nanoteknoloji",
+      "tip": "Lisans",
+      "puanLink": "/nanobilim-ve-nanoteknoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/nanobilim-ve-nanoteknoloji-icin-kac-net-gerekir",
+      "maasLink": "/nanobilim-ve-nanoteknoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 381,
+      "ad": "Nanoteknoloji Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/nanoteknoloji-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/nanoteknoloji-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/nanoteknoloji-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 382,
+      "ad": "Nüfus ve Vatandaşlık (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/nufus-ve-vatandaslik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/nufus-ve-vatandaslik-icin-kac-net-gerekir",
+      "maasLink": "/nufus-ve-vatandaslik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 383,
+      "ad": "Nükleer Enerji Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/nukleer-enerji-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/nukleer-enerji-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/nukleer-enerji-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 384,
+      "ad": "Nükleer Teknoloji ve Radyasyon Güvenliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/nukleer-teknoloji-ve-radyasyon-guvenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/nukleer-teknoloji-ve-radyasyon-guvenligi-icin-kac-net-gerekir",
+      "maasLink": "/nukleer-teknoloji-ve-radyasyon-guvenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 385,
+      "ad": "Nükleer Tıp Teknikleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/nukleer-tip-teknikleri-2-yillik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/nukleer-tip-teknikleri-icin-kac-net-gerekir",
+      "maasLink": "/nukleer-tip-teknikleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 386,
+      "ad": "Odyoloji",
+      "tip": "Lisans",
+      "puanLink": "/odyoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/odyoloji-icin-kac-net-gerekir",
+      "maasLink": "/odyoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 387,
+      "ad": "Odyometri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/odyometri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/odyometri-icin-kac-net-gerekir",
+      "maasLink": "/odyometri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 388,
+      "ad": "Okul Öncesi Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/okul-oncesi-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/okul-oncesi-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/okul-oncesi-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 389,
+      "ad": "Optik ve Akustik Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/optik-ve-akustik-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/optik-ve-akustik-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/optik-ve-akustik-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 390,
+      "ad": "Optisyenlik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/optisyenlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/optisyenlik-icin-kac-net-gerekir",
+      "maasLink": "/optisyenlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 391,
+      "ad": "Organik Tarım (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/organik-tarim-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/organik-tarim-icin-kac-net-gerekir",
+      "maasLink": "/organik-tarim-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 392,
+      "ad": "Organik Tarım İşletmeciliği",
+      "tip": "Lisans",
+      "puanLink": "/organik-tarim-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/organik-tarim-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/organik-tarim-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 393,
+      "ad": "Orman Endüstrisi Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/orman-endustrisi-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/orman-endustrisi-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/orman-endustrisi-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 394,
+      "ad": "Orman Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/orman-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/orman-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/orman-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 395,
+      "ad": "Ormancılık ve Orman Ürünleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/ormancilik-ve-orman-urunleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ormancilik-ve-orman-urunleri-icin-kac-net-gerekir",
+      "maasLink": "/ormancilik-ve-orman-urunleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 396,
+      "ad": "Ortez ve Protez",
+      "tip": "Lisans",
+      "puanLink": "/ortez-ve-protez-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ortez-ve-protez-icin-kac-net-gerekir",
+      "maasLink": "/ortez-ve-protez-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 397,
+      "ad": "Ortopedik Protez ve Ortez (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/ortopedik-protez-ve-ortez-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ortopedik-protez-ve-ortez-icin-kac-net-gerekir",
+      "maasLink": "/ortopedik-protez-ve-ortez-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 398,
+      "ad": "Otel Yöneticiliği",
+      "tip": "Lisans",
+      "puanLink": "/otel-yoneticiligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/otel-yoneticiligi-icin-kac-net-gerekir",
+      "maasLink": "/otel-yoneticiligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 399,
+      "ad": "Otobüs Kaptanlığı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/otobus-kaptanligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/otobus-kaptanligi-icin-kac-net-gerekir",
+      "maasLink": "/otobus-kaptanligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 400,
+      "ad": "Otomotiv Gövde ve Yüzey İşlem Teknolojileri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/otomotiv-govde-ve-yuzey-islem-teknolojileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/otomotiv-govde-ve-yuzey-islem-teknolojileri-icin-kac-net-gerekir",
+      "maasLink": "/otomotiv-govde-ve-yuzey-islem-teknolojileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 401,
+      "ad": "Otomotiv Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/otomotiv-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/otomotiv-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/otomotiv-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 402,
+      "ad": "Otomotiv Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/otomotiv-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/otomotiv-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/otomotiv-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 403,
+      "ad": "Otopsi Yardımcılığı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/otopsi-yardimciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/otopsi-yardimciligi-icin-kac-net-gerekir",
+      "maasLink": "/otopsi-yardimciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 404,
+      "ad": "Özel Güvenlik ve Koruma (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/ozel-guvenlik-ve-koruma-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ozel-guvenlik-ve-koruma-icin-kac-net-gerekir",
+      "maasLink": "/ozel-guvenlik-ve-koruma-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 405,
+      "ad": "Pastacılık ve Ekmekçilik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/pastacilik-ve-ekmekcilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/pastacilik-ve-ekmekcilik-icin-kac-net-gerekir",
+      "maasLink": "/pastacilik-ve-ekmekcilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 406,
+      "ad": "Patoloji Laboratuvar Teknikleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/patoloji-laboratuvar-teknikleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/patoloji-laboratuvar-teknikleri-icin-kac-net-gerekir",
+      "maasLink": "/patoloji-laboratuvar-teknikleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 407,
+      "ad": "Pazarlama",
+      "tip": "Lisans",
+      "puanLink": "/pazarlama-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/pazarlama-icin-kac-net-gerekir",
+      "maasLink": "/pazarlama-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 408,
+      "ad": "Perakende Satış ve Mağaza Yönetimi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/perakende-satis-ve-magaza-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/perakende-satis-ve-magaza-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/perakende-satis-ve-magaza-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 409,
+      "ad": "Perfüzyon",
+      "tip": "Lisans",
+      "puanLink": "/perfuzyon-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/perfuzyon-icin-kac-net-gerekir",
+      "maasLink": "/perfuzyon-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 410,
+      "ad": "Petrol ve Doğalgaz Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/petrol-ve-dogalgaz-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/petrol-ve-dogalgaz-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/petrol-ve-dogalgaz-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 411,
+      "ad": "Peyzaj ve Süs Bitkileri Yetiştiriciliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/peyzaj-ve-sus-bitkileri-yetistiriciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/peyzaj-ve-sus-bitkileri-yetistiriciligi-icin-kac-net-gerekir",
+      "maasLink": "/peyzaj-ve-sus-bitkileri-yetistiriciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 412,
+      "ad": "Pilotaj",
+      "tip": "Lisans",
+      "puanLink": "/pilotaj-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/pilotaj-icin-kac-net-gerekir",
+      "maasLink": "/pilotaj-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 413,
+      "ad": "Podoloji (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/podoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/podoloji-icin-kac-net-gerekir",
+      "maasLink": "/podoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 414,
+      "ad": "Polimer Malzeme Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/polimer-malzeme-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/polimer-malzeme-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/polimer-malzeme-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 415,
+      "ad": "Polimer Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/polimer-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/polimer-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/polimer-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 416,
+      "ad": "Politika ve Ekonomi",
+      "tip": "Lisans",
+      "puanLink": "/politika-ve-ekonomi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/politika-ve-ekonomi-icin-kac-net-gerekir",
+      "maasLink": "/politika-ve-ekonomi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 417,
+      "ad": "Posta Hizmetleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/posta-hizmetleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/posta-hizmetleri-icin-kac-net-gerekir",
+      "maasLink": "/posta-hizmetleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 418,
+      "ad": "Protohistorya ve Onlisans Asya Arkeolojisi",
+      "tip": "Lisans",
+      "puanLink": "/protohistorya-ve-on-asya-arkeolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/protohistorya-ve-on-asya-arkeolojisi-icin-kac-net-gerekir",
+      "maasLink": "/protohistorya-ve-on-asya-arkeolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 419,
+      "ad": "Psikolojik Danışmanlık ve Rehberlik Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/psikolojik-danismanlik-ve-rehberlik-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/psikolojik-danismanlik-ve-rehberlik-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/psikolojik-danismanlik-ve-rehberlik-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 420,
+      "ad": "Radyo ve Televizyon Programcılığı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/radyo-ve-televizyon-programciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/radyo-ve-televizyon-programciligi-icin-kac-net-gerekir",
+      "maasLink": "/radyo-ve-televizyon-programciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 421,
+      "ad": "Radyo ve Televizyon Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/radyo-ve-televizyon-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/radyo-ve-televizyon-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/radyo-ve-televizyon-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 422,
+      "ad": "Radyo, Televizyon ve Sinema",
+      "tip": "Lisans",
+      "puanLink": "/radyo-televizyon-ve-sinema-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/radyo-televizyon-ve-sinema-icin-kac-net-gerekir",
+      "maasLink": "/radyo-televizyon-ve-sinema-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 423,
+      "ad": "Radyoterapi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/radyoterapi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/radyoterapi-icin-kac-net-gerekir",
+      "maasLink": "/radyoterapi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 424,
+      "ad": "Rafineri ve Petro-Kimya Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/rafineri-ve-petro-kimya-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/rafineri-ve-petro-kimya-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/rafineri-ve-petro-kimya-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 425,
+      "ad": "Raylı Sistemler Elektrik ve Elektronik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/rayli-sistemler-elektrik-ve-elektronik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/rayli-sistemler-elektrik-ve-elektronik-icin-kac-net-gerekir",
+      "maasLink": "/rayli-sistemler-elektrik-ve-elektronik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 426,
+      "ad": "Raylı Sistemler İşletmeciliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/rayli-sistemler-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/rayli-sistemler-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/rayli-sistemler-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 427,
+      "ad": "Raylı Sistemler Makine Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/rayli-sistemler-makine-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/rayli-sistemler-makine-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/rayli-sistemler-makine-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 428,
+      "ad": "Raylı Sistemler Makinistliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/rayli-sistemler-makinistligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/rayli-sistemler-makinistligi-icin-kac-net-gerekir",
+      "maasLink": "/rayli-sistemler-makinistligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 429,
+      "ad": "Raylı Sistemler Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/rayli-sistemler-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/rayli-sistemler-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/rayli-sistemler-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 430,
+      "ad": "Raylı Sistemler Yol Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/rayli-sistemler-yol-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/rayli-sistemler-yol-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/rayli-sistemler-yol-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 431,
+      "ad": "Reklam Tasarımı ve İletişimi",
+      "tip": "Lisans",
+      "puanLink": "/reklam-tasarimi-ve-iletisimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/reklam-tasarimi-ve-iletisimi-icin-kac-net-gerekir",
+      "maasLink": "/reklam-tasarimi-ve-iletisimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 432,
+      "ad": "Reklamcılık",
+      "tip": "Lisans",
+      "puanLink": "/reklamcilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/reklamcilik-icin-kac-net-gerekir",
+      "maasLink": "/reklamcilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 433,
+      "ad": "Rekreasyon",
+      "tip": "Lisans",
+      "puanLink": "/rekreasyon-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/rekreasyon-icin-kac-net-gerekir",
+      "maasLink": "/rekreasyon-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 434,
+      "ad": "Rekreasyon Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/rekreasyon-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/rekreasyon-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/rekreasyon-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 435,
+      "ad": "Rus Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/rus-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/rus-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/rus-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 436,
+      "ad": "Rus Dili ve Edebiyatı Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/rus-dili-ve-edebiyati-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/rus-dili-ve-edebiyati-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/rus-dili-ve-edebiyati-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 437,
+      "ad": "Rusça Mütercim ve Tercümanlık",
+      "tip": "Lisans",
+      "puanLink": "/rusca-mutercim-ve-tercumanlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/rusca-mutercim-ve-tercumanlik-icin-kac-net-gerekir",
+      "maasLink": "/rusca-mutercim-ve-tercumanlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 438,
+      "ad": "Saç Bakımı ve Güzellik Hizmetleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sac-bakimi-ve-guzellik-hizmetleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sac-bakimi-ve-guzellik-hizmetleri-icin-kac-net-gerekir",
+      "maasLink": "/sac-bakimi-ve-guzellik-hizmetleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 439,
+      "ad": "Sağlık Bilgi Sistemleri Teknikerliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/saglik-bilgi-sistemleri-teknikerligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/saglik-bilgi-sistemleri-teknikerligi-icin-kac-net-gerekir",
+      "maasLink": "/saglik-bilgi-sistemleri-teknikerligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 440,
+      "ad": "Sağlık Kurumları İşletmeciliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/saglik-kurumlari-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/saglik-kurumlari-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/saglik-kurumlari-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 441,
+      "ad": "Sağlık Turizmi İşletmeciliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/saglik-turizmi-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/saglik-turizmi-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/saglik-turizmi-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 442,
+      "ad": "Sağlık Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/saglik-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/saglik-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/saglik-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 443,
+      "ad": "Sahne Işık ve Ses Teknolojileri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sahne-isik-ve-ses-teknolojileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sahne-isik-ve-ses-teknolojileri-icin-kac-net-gerekir",
+      "maasLink": "/sahne-isik-ve-ses-teknolojileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 444,
+      "ad": "Sahne ve Dekor Tasarımı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sahne-ve-dekor-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sahne-ve-dekor-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/sahne-ve-dekor-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 445,
+      "ad": "Sanal ve Artırılmış Gerçeklik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sanal-ve-artirilmis-gerceklik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sanal-ve-artirilmis-gerceklik-icin-kac-net-gerekir",
+      "maasLink": "/sanal-ve-artirilmis-gerceklik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 446,
+      "ad": "Sanat Tarihi",
+      "tip": "Lisans",
+      "puanLink": "/sanat-tarihi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sanat-tarihi-icin-kac-net-gerekir",
+      "maasLink": "/sanat-tarihi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 447,
+      "ad": "Sanat ve Kültür Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/sanat-ve-kultur-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sanat-ve-kultur-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/sanat-ve-kultur-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 448,
+      "ad": "Sanat ve Sosyal Bilimler Programları",
+      "tip": "Lisans",
+      "puanLink": "/sanat-ve-sosyal-bilimler-programlari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sanat-ve-sosyal-bilimler-programlari-icin-kac-net-gerekir",
+      "maasLink": "/sanat-ve-sosyal-bilimler-programlari-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 449,
+      "ad": "Seracılık (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/seracilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/seracilik-icin-kac-net-gerekir",
+      "maasLink": "/seracilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 450,
+      "ad": "Seramik ve Cam Tasarımı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/seramik-ve-cam-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/seramik-ve-cam-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/seramik-ve-cam-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 451,
+      "ad": "Sermaye Piyasası",
+      "tip": "Lisans",
+      "puanLink": "/sermaye-piyasasi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sermaye-piyasasi-icin-kac-net-gerekir",
+      "maasLink": "/sermaye-piyasasi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 452,
+      "ad": "Seyahat İşletmeciliği",
+      "tip": "Lisans",
+      "puanLink": "/seyahat-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/seyahat-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/seyahat-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 453,
+      "ad": "Seyahat İşletmeciliği ve Turizm Rehberliği",
+      "tip": "Lisans",
+      "puanLink": "/seyahat-isletmeciligi-ve-turizm-rehberligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/seyahat-isletmeciligi-ve-turizm-rehberligi-icin-kac-net-gerekir",
+      "maasLink": "/seyahat-isletmeciligi-ve-turizm-rehberligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 454,
+      "ad": "Siber Güvenlik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/siber-guvenlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/siber-guvenlik-icin-kac-net-gerekir",
+      "maasLink": "/siber-guvenlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 455,
+      "ad": "Siber Güvenlik Analistliği ve Operatörlüğü (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/siber-guvenlik-analistligi-ve-operatorlugu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/siber-guvenlik-analistligi-ve-operatorlugu-icin-kac-net-gerekir",
+      "maasLink": "/siber-guvenlik-analistligi-ve-operatorlugu-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 456,
+      "ad": "Sigortacılık",
+      "tip": "Lisans",
+      "puanLink": "/sigortacilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sigortacilik-icin-kac-net-gerekir",
+      "maasLink": "/sigortacilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 457,
+      "ad": "Sigortacılık ve Aktüerya Bilimleri",
+      "tip": "Lisans",
+      "puanLink": "/sigortacilik-ve-aktuerya-bilimleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sigortacilik-ve-aktuerya-bilimleri-icin-kac-net-gerekir",
+      "maasLink": "/sigortacilik-ve-aktuerya-bilimleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 458,
+      "ad": "Sigortacılık ve Risk Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/sigortacilik-ve-risk-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sigortacilik-ve-risk-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/sigortacilik-ve-risk-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 459,
+      "ad": "Sigortacılık ve Sosyal Güvenlik",
+      "tip": "Lisans",
+      "puanLink": "/sigortacilik-ve-sosyal-guvenlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sigortacilik-ve-sosyal-guvenlik-icin-kac-net-gerekir",
+      "maasLink": "/sigortacilik-ve-sosyal-guvenlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 460,
+      "ad": "Silah Sanayi Teknikerliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/silah-sanayi-teknikerligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/silah-sanayi-teknikerligi-icin-kac-net-gerekir",
+      "maasLink": "/silah-sanayi-teknikerligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 461,
+      "ad": "Sinema ve Dijital Medya",
+      "tip": "Lisans",
+      "puanLink": "/sinema-ve-dijital-medya-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sinema-ve-dijital-medya-icin-kac-net-gerekir",
+      "maasLink": "/sinema-ve-dijital-medya-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 462,
+      "ad": "Sinema ve Televizyon",
+      "tip": "Lisans",
+      "puanLink": "/sinema-ve-televizyon-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sinema-ve-televizyon-icin-kac-net-gerekir",
+      "maasLink": "/sinema-ve-televizyon-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 463,
+      "ad": "Sinoloji",
+      "tip": "Lisans",
+      "puanLink": "/sinoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sinoloji-icin-kac-net-gerekir",
+      "maasLink": "/sinoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 464,
+      "ad": "Sivil Hava Ulaştırma İşletmeciliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sivil-hava-ulastirma-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sivil-hava-ulastirma-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/sivil-hava-ulastirma-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 465,
+      "ad": "Sivil Havacılık Kabin Hizmetleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sivil-havacilik-kabin-hizmetleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sivil-havacilik-kabin-hizmetleri-icin-kac-net-gerekir",
+      "maasLink": "/sivil-havacilik-kabin-hizmetleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 466,
+      "ad": "Sivil Savunma ve İtfaiyecilik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sivil-savunma-ve-itfaiyecilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sivil-savunma-ve-itfaiyecilik-icin-kac-net-gerekir",
+      "maasLink": "/sivil-savunma-ve-itfaiyecilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 467,
+      "ad": "Siyasal Bilimler",
+      "tip": "Lisans",
+      "puanLink": "/siyasal-bilimler-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/siyasal-bilimler-icin-kac-net-gerekir",
+      "maasLink": "/siyasal-bilimler-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 468,
+      "ad": "Siyaset Bilimi",
+      "tip": "Lisans",
+      "puanLink": "/siyaset-bilimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/siyaset-bilimi-icin-kac-net-gerekir",
+      "maasLink": "/siyaset-bilimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 469,
+      "ad": "Sondaj Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sondaj-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sondaj-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/sondaj-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 470,
+      "ad": "Sosyal Bilgiler Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/sosyal-bilgiler-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sosyal-bilgiler-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/sosyal-bilgiler-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 471,
+      "ad": "Sosyal Güvenlik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sosyal-guvenlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sosyal-guvenlik-icin-kac-net-gerekir",
+      "maasLink": "/sosyal-guvenlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 472,
+      "ad": "Sosyal Hizmetler (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sosyal-hizmetler-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sosyal-hizmetler-icin-kac-net-gerekir",
+      "maasLink": "/sosyal-hizmetler-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 473,
+      "ad": "Sosyal Medya Yöneticiliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sosyal-medya-yoneticiligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sosyal-medya-yoneticiligi-icin-kac-net-gerekir",
+      "maasLink": "/sosyal-medya-yoneticiligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 474,
+      "ad": "Spor Yöneticiliği",
+      "tip": "Lisans",
+      "puanLink": "/spor-yoneticiligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/spor-yoneticiligi-icin-kac-net-gerekir",
+      "maasLink": "/spor-yoneticiligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 475,
+      "ad": "Spor Yönetimi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/spor-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/spor-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/spor-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 476,
+      "ad": "Su Altı Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/su-alti-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/su-alti-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/su-alti-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 477,
+      "ad": "Su Bilimleri ve Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/su-bilimleri-ve-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/su-bilimleri-ve-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/su-bilimleri-ve-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 478,
+      "ad": "Su Ürünleri İşleme Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/su-urunleri-isleme-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/su-urunleri-isleme-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/su-urunleri-isleme-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 479,
+      "ad": "Su Ürünleri Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/su-urunleri-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/su-urunleri-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/su-urunleri-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 480,
+      "ad": "Sulama Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sulama-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sulama-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/sulama-teknolojisi-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 481,
+      "ad": "Sümeroloji",
+      "tip": "Lisans",
+      "puanLink": "/sumeroloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sumeroloji-icin-kac-net-gerekir",
+      "maasLink": "/sumeroloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 482,
+      "ad": "Süryani Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/suryani-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/suryani-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/suryani-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 483,
+      "ad": "Süt Teknolojisi",
+      "tip": "Lisans",
+      "puanLink": "/sut-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sut-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/sut-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 484,
+      "ad": "Süt ve Besi Hayvancılığı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sut-ve-besi-hayvanciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sut-ve-besi-hayvanciligi-icin-kac-net-gerekir",
+      "maasLink": "/sut-ve-besi-hayvanciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 485,
+      "ad": "Süt ve Ürünleri Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sut-ve-urunleri-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sut-ve-urunleri-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/sut-ve-urunleri-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 486,
+      "ad": "Şarap Üretim Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/sarap-uretim-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sarap-uretim-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/sarap-uretim-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 487,
+      "ad": "Şehir ve Bölge Planlama",
+      "tip": "Lisans",
+      "puanLink": "/sehir-ve-bolge-planlama-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/sehir-ve-bolge-planlama-icin-kac-net-gerekir",
+      "maasLink": "/sehir-ve-bolge-planlama-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 488,
+      "ad": "Tahribatsız Muayene (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/tahribatsiz-muayene-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tahribatsiz-muayene-icin-kac-net-gerekir",
+      "maasLink": "/tahribatsiz-muayene-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 489,
+      "ad": "Takı Tasarımı",
+      "tip": "Lisans",
+      "puanLink": "/taki-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/taki-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/taki-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 490,
+      "ad": "Takı Tasarımı ve İmalatı",
+      "tip": "Lisans",
+      "puanLink": "/taki-tasarimi-ve-imalati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/taki-tasarimi-ve-imalati-icin-kac-net-gerekir",
+      "maasLink": "/taki-tasarimi-ve-imalati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 491,
+      "ad": "Tapu Kadastro (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/tapu-kadastro-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tapu-kadastro-icin-kac-net-gerekir",
+      "maasLink": "/tapu-kadastro-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 492,
+      "ad": "Tapu ve Kadastro",
+      "tip": "Onlisans",
+      "puanLink": "/tapu-ve-kadastro-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tapu-ve-kadastro-icin-kac-net-gerekir",
+      "maasLink": "/tapu-ve-kadastro-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 493,
+      "ad": "Tarım Ekonomisi",
+      "tip": "Lisans",
+      "puanLink": "/tarim-ekonomisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarim-ekonomisi-icin-kac-net-gerekir",
+      "maasLink": "/tarim-ekonomisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 494,
+      "ad": "Tarım Makineleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/tarim-makineleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarim-makineleri-icin-kac-net-gerekir",
+      "maasLink": "/tarim-makineleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 495,
+      "ad": "Tarım Makineleri ve Teknolojileri Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/tarim-makineleri-ve-teknolojileri-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarim-makineleri-ve-teknolojileri-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/tarim-makineleri-ve-teknolojileri-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 496,
+      "ad": "Tarım Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/tarim-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarim-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/tarim-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 497,
+      "ad": "Tarım Ticareti ve İşletmeciliği",
+      "tip": "Lisans",
+      "puanLink": "/tarim-ticareti-ve-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarim-ticareti-ve-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/tarim-ticareti-ve-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 498,
+      "ad": "Tarımsal Biyoteknoloji",
+      "tip": "Lisans",
+      "puanLink": "/tarimsal-biyoteknoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarimsal-biyoteknoloji-icin-kac-net-gerekir",
+      "maasLink": "/tarimsal-biyoteknoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 499,
+      "ad": "Tarımsal Genetik Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/tarimsal-genetik-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarimsal-genetik-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/tarimsal-genetik-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 500,
+      "ad": "Tarımsal İşletmecilik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/tarimsal-isletmecilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarimsal-isletmecilik-icin-kac-net-gerekir",
+      "maasLink": "/tarimsal-isletmecilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 501,
+      "ad": "Tarımsal Yapılar ve Sulama",
+      "tip": "Lisans",
+      "puanLink": "/tarimsal-yapilar-ve-sulama-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarimsal-yapilar-ve-sulama-icin-kac-net-gerekir",
+      "maasLink": "/tarimsal-yapilar-ve-sulama-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 502,
+      "ad": "Tarih Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/tarih-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarih-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/tarih-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 503,
+      "ad": "Tarih Öncesi Arkeolojisi",
+      "tip": "Lisans",
+      "puanLink": "/tarih-oncesi-arkeolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarih-oncesi-arkeolojisi-icin-kac-net-gerekir",
+      "maasLink": "/tarih-oncesi-arkeolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 504,
+      "ad": "Tarla Bitkileri",
+      "tip": "Lisans",
+      "puanLink": "/tarla-bitkileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarla-bitkileri-icin-kac-net-gerekir",
+      "maasLink": "/tarla-bitkileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 505,
+      "ad": "Tarla Bitkileri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/tarla-bitkileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tarla-bitkileri-icin-kac-net-gerekir",
+      "maasLink": "/tarla-bitkileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 506,
+      "ad": "Teknoloji ve Bilgi Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/teknoloji-ve-bilgi-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/teknoloji-ve-bilgi-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/teknoloji-ve-bilgi-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 507,
+      "ad": "Tekstil Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/tekstil-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tekstil-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/tekstil-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 508,
+      "ad": "Tekstil Tasarımı",
+      "tip": "Lisans",
+      "puanLink": "/tekstil-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tekstil-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/tekstil-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 509,
+      "ad": "Tekstil Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/tekstil-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tekstil-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/tekstil-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 510,
+      "ad": "Tekstil ve Halı Makineleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/tekstil-ve-hali-makineleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tekstil-ve-hali-makineleri-icin-kac-net-gerekir",
+      "maasLink": "/tekstil-ve-hali-makineleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 511,
+      "ad": "Tekstil ve Moda Tasarımı",
+      "tip": "Lisans",
+      "puanLink": "/tekstil-ve-moda-tasarimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tekstil-ve-moda-tasarimi-icin-kac-net-gerekir",
+      "maasLink": "/tekstil-ve-moda-tasarimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 512,
+      "ad": "Televizyon Haberciliği ve Programcılığı",
+      "tip": "Lisans",
+      "puanLink": "/televizyon-haberciligi-ve-programciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/televizyon-haberciligi-ve-programciligi-icin-kac-net-gerekir",
+      "maasLink": "/televizyon-haberciligi-ve-programciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 513,
+      "ad": "Tıbbi Laboratuvar Teknikleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/tibbi-laboratuvar-teknikleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tibbi-laboratuvar-teknikleri-icin-kac-net-gerekir",
+      "maasLink": "/tibbi-laboratuvar-teknikleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 514,
+      "ad": "Tıbbi Tanıtım ve Pazarlama (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/tibbi-tanitim-ve-pazarlama-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tibbi-tanitim-ve-pazarlama-icin-kac-net-gerekir",
+      "maasLink": "/tibbi-tanitim-ve-pazarlama-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 515,
+      "ad": "Tıbbi ve Aromatik Bitkiler (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/tibbi-ve-aromatik-bitkiler-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tibbi-ve-aromatik-bitkiler-icin-kac-net-gerekir",
+      "maasLink": "/tibbi-ve-aromatik-bitkiler-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 516,
+      "ad": "Tıp Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/tip-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tip-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/tip-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 517,
+      "ad": "Tiyatro Eleştirmenliği ve Dramaturji",
+      "tip": "Lisans",
+      "puanLink": "/tiyatro-elestirmenligi-ve-dramaturji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tiyatro-elestirmenligi-ve-dramaturji-icin-kac-net-gerekir",
+      "maasLink": "/tiyatro-elestirmenligi-ve-dramaturji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 518,
+      "ad": "Tohum Bilimi ve Teknolojisi",
+      "tip": "Lisans",
+      "puanLink": "/tohum-bilimi-ve-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tohum-bilimi-ve-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/tohum-bilimi-ve-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 519,
+      "ad": "Tohumculuk Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/tohumculuk-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tohumculuk-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/tohumculuk-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 520,
+      "ad": "Toprak Bilimi ve Bitki Besleme",
+      "tip": "Lisans",
+      "puanLink": "/toprak-bilimi-ve-bitki-besleme-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/toprak-bilimi-ve-bitki-besleme-icin-kac-net-gerekir",
+      "maasLink": "/toprak-bilimi-ve-bitki-besleme-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 521,
+      "ad": "Turist Rehberliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/turist-rehberligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/turist-rehberligi-icin-kac-net-gerekir",
+      "maasLink": "/turist-rehberligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 522,
+      "ad": "Turizm Animasyonu (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/turizm-animasyonu-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/turizm-animasyonu-icin-kac-net-gerekir",
+      "maasLink": "/turizm-animasyonu-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 523,
+      "ad": "Turizm İşletmeciliği",
+      "tip": "Lisans",
+      "puanLink": "/turizm-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/turizm-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/turizm-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 524,
+      "ad": "Turizm Rehberliği",
+      "tip": "Lisans",
+      "puanLink": "/turizm-rehberligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/turizm-rehberligi-icin-kac-net-gerekir",
+      "maasLink": "/turizm-rehberligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 525,
+      "ad": "Turizm ve Otel İşletmeciliği",
+      "tip": "Lisans",
+      "puanLink": "/turizm-ve-otel-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/turizm-ve-otel-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/turizm-ve-otel-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 526,
+      "ad": "Turizm ve Seyahat Hizmetleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/turizm-ve-seyahat-hizmetleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/turizm-ve-seyahat-hizmetleri-icin-kac-net-gerekir",
+      "maasLink": "/turizm-ve-seyahat-hizmetleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 527,
+      "ad": "Türk Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/turk-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/turk-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/turk-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 528,
+      "ad": "Türk Dili ve Edebiyatı Öğretmenliği",
+      "tip": "Lisans",
+      "puanLink": "/turk-dili-ve-edebiyati-ogretmenligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/turk-dili-ve-edebiyati-ogretmenligi-icin-kac-net-gerekir",
+      "maasLink": "/turk-dili-ve-edebiyati-ogretmenligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 529,
+      "ad": "Türk Halkbilimi",
+      "tip": "Lisans",
+      "puanLink": "/turk-halkbilimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/turk-halkbilimi-icin-kac-net-gerekir",
+      "maasLink": "/turk-halkbilimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 530,
+      "ad": "Türk İslam Arkeolojisi",
+      "tip": "Lisans",
+      "puanLink": "/turk-islam-arkeolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/turk-islam-arkeolojisi-icin-kac-net-gerekir",
+      "maasLink": "/turk-islam-arkeolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 531,
+      "ad": "Türkoloji",
+      "tip": "Lisans",
+      "puanLink": "/turkoloji-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/turkoloji-icin-kac-net-gerekir",
+      "maasLink": "/turkoloji-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 532,
+      "ad": "Tütün Eksperliği",
+      "tip": "Lisans",
+      "puanLink": "/tutun-eksperligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/tutun-eksperligi-icin-kac-net-gerekir",
+      "maasLink": "/tutun-eksperligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 533,
+      "ad": "Uçak Bakım ve Onarım",
+      "tip": "Lisans",
+      "puanLink": "/ucak-bakim-ve-onarim-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ucak-bakim-ve-onarim-icin-kac-net-gerekir",
+      "maasLink": "/ucak-bakim-ve-onarim-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 534,
+      "ad": "Uçak Elektrik ve Elektroniği",
+      "tip": "Lisans",
+      "puanLink": "/ucak-elektrik-ve-elektronigi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ucak-elektrik-ve-elektronigi-icin-kac-net-gerekir",
+      "maasLink": "/ucak-elektrik-ve-elektronigi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 535,
+      "ad": "Uçak Gövde ve Motor Bakımı",
+      "tip": "Lisans",
+      "puanLink": "/ucak-govde-ve-motor-bakimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ucak-govde-ve-motor-bakimi-icin-kac-net-gerekir",
+      "maasLink": "/ucak-govde-ve-motor-bakimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 536,
+      "ad": "Uçak Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/ucak-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ucak-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/ucak-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 537,
+      "ad": "Uçuş Harekat Yöneticiliği (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/ucus-harekat-yoneticiligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ucus-harekat-yoneticiligi-icin-kac-net-gerekir",
+      "maasLink": "/ucus-harekat-yoneticiligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 538,
+      "ad": "Ukrayna Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/ukrayna-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ukrayna-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/ukrayna-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 539,
+      "ad": "Ulaştırma ve Trafik Hizmetleri (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/ulastirma-ve-trafik-hizmetleri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ulastirma-ve-trafik-hizmetleri-icin-kac-net-gerekir",
+      "maasLink": "/ulastirma-ve-trafik-hizmetleri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 540,
+      "ad": "Uluslararası Ekonomi",
+      "tip": "Lisans",
+      "puanLink": "/uluslararasi-ekonomi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uluslararasi-ekonomi-icin-kac-net-gerekir",
+      "maasLink": "/uluslararasi-ekonomi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 541,
+      "ad": "Uluslararası Finans",
+      "tip": "Lisans",
+      "puanLink": "/uluslararasi-finans-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uluslararasi-finans-icin-kac-net-gerekir",
+      "maasLink": "/uluslararasi-finans-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 542,
+      "ad": "Uluslararası Finans ve Bankacılık",
+      "tip": "Lisans",
+      "puanLink": "/uluslararasi-finans-ve-bankacilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uluslararasi-finans-ve-bankacilik-icin-kac-net-gerekir",
+      "maasLink": "/uluslararasi-finans-ve-bankacilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 543,
+      "ad": "Uluslararası Girişimcilik",
+      "tip": "Lisans",
+      "puanLink": "/uluslararasi-girisimcilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uluslararasi-girisimcilik-icin-kac-net-gerekir",
+      "maasLink": "/uluslararasi-girisimcilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 544,
+      "ad": "Uluslararası İlişkiler",
+      "tip": "Lisans",
+      "puanLink": "/uluslararasi-iliskiler-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uluslararasi-iliskiler-icin-kac-net-gerekir",
+      "maasLink": "/uluslararasi-iliskiler-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 545,
+      "ad": "Uluslararası İşletme Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/uluslararasi-isletme-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uluslararasi-isletme-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/uluslararasi-isletme-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 546,
+      "ad": "Uluslararası Ticaret",
+      "tip": "Lisans",
+      "puanLink": "/uluslararasi-ticaret-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uluslararasi-ticaret-icin-kac-net-gerekir",
+      "maasLink": "/uluslararasi-ticaret-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 547,
+      "ad": "Uluslararası Ticaret ve Finans",
+      "tip": "Lisans",
+      "puanLink": "/uluslararasi-ticaret-ve-finans-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uluslararasi-ticaret-ve-finans-icin-kac-net-gerekir",
+      "maasLink": "/uluslararasi-ticaret-ve-finans-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 548,
+      "ad": "Uluslararası Ticaret ve Finansman",
+      "tip": "Lisans",
+      "puanLink": "/uluslararasi-ticaret-ve-finansman-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uluslararasi-ticaret-ve-finansman-icin-kac-net-gerekir",
+      "maasLink": "/uluslararasi-ticaret-ve-finansman-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 549,
+      "ad": "Uluslararası Ticaret ve İşletmecilik",
+      "tip": "Lisans",
+      "puanLink": "/uluslararasi-ticaret-ve-isletmecilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uluslararasi-ticaret-ve-isletmecilik-icin-kac-net-gerekir",
+      "maasLink": "/uluslararasi-ticaret-ve-isletmecilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 550,
+      "ad": "Uluslararası Ticaret ve Lojistik",
+      "tip": "Lisans",
+      "puanLink": "/uluslararasi-ticaret-ve-lojistik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uluslararasi-ticaret-ve-lojistik-icin-kac-net-gerekir",
+      "maasLink": "/uluslararasi-ticaret-ve-lojistik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 551,
+      "ad": "Un ve Unlu Mamuller Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/un-ve-unlu-mamuller-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/un-ve-unlu-mamuller-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/un-ve-unlu-mamuller-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 552,
+      "ad": "Urdu Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/urdu-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/urdu-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/urdu-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 553,
+      "ad": "Uygulamalı İngilizce Çevirmenlik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/uygulamali-ingilizce-cevirmenlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uygulamali-ingilizce-cevirmenlik-icin-kac-net-gerekir",
+      "maasLink": "/uygulamali-ingilizce-cevirmenlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 554,
+      "ad": "Uygulamalı İspanyolca Çevirmenlik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/uygulamali-ispanyolca-cevirmenlik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uygulamali-ispanyolca-cevirmenlik-icin-kac-net-gerekir",
+      "maasLink": "/uygulamali-ispanyolca-cevirmenlik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 555,
+      "ad": "Uzay Bilimleri ve Teknolojileri",
+      "tip": "Lisans",
+      "puanLink": "/uzay-bilimleri-ve-teknolojileri-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uzay-bilimleri-ve-teknolojileri-icin-kac-net-gerekir",
+      "maasLink": "/uzay-bilimleri-ve-teknolojileri-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 556,
+      "ad": "Uzay ve Uydu Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/uzay-ve-uydu-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uzay-ve-uydu-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/uzay-ve-uydu-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 557,
+      "ad": "Üretimde Kalite Kontrol (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/uretimde-kalite-kontrol-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/uretimde-kalite-kontrol-icin-kac-net-gerekir",
+      "maasLink": "/uretimde-kalite-kontrol-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 558,
+      "ad": "Web Tasarımı ve Kodlama (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/web-tasarimi-ve-kodlama-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/web-tasarimi-ve-kodlama-icin-kac-net-gerekir",
+      "maasLink": "/web-tasarimi-ve-kodlama-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 559,
+      "ad": "Yaban Hayatı Ekolojisi ve Yönetimi",
+      "tip": "Lisans",
+      "puanLink": "/yaban-hayati-ekolojisi-ve-yonetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yaban-hayati-ekolojisi-ve-yonetimi-icin-kac-net-gerekir",
+      "maasLink": "/yaban-hayati-ekolojisi-ve-yonetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 560,
+      "ad": "Yağ Endüstrisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/yag-endustrisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yag-endustrisi-icin-kac-net-gerekir",
+      "maasLink": "/yag-endustrisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 561,
+      "ad": "Yapay Zeka ve Veri Mühendisliği",
+      "tip": "Lisans",
+      "puanLink": "/yapay-zeka-ve-veri-muhendisligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yapay-zeka-ve-veri-muhendisligi-icin-kac-net-gerekir",
+      "maasLink": "/yapay-zeka-ve-veri-muhendisligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 562,
+      "ad": "Yapı Denetimi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/yapi-denetimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yapi-denetimi-icin-kac-net-gerekir",
+      "maasLink": "/yapi-denetimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 563,
+      "ad": "Yapı Ressamlığı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/yapi-ressamligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yapi-ressamligi-icin-kac-net-gerekir",
+      "maasLink": "/yapi-ressamligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 564,
+      "ad": "Yapı Tesisat Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/yapi-tesisat-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yapi-tesisat-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/yapi-tesisat-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 565,
+      "ad": "Yapı Yalıtım Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/yapi-yalitim-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yapi-yalitim-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/yapi-yalitim-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 566,
+      "ad": "Yaşlı Bakımı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/yasli-bakimi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yasli-bakimi-icin-kac-net-gerekir",
+      "maasLink": "/yasli-bakimi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 567,
+      "ad": "Yat Kaptanlığı (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/yat-kaptanligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yat-kaptanligi-icin-kac-net-gerekir",
+      "maasLink": "/yat-kaptanligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 568,
+      "ad": "Yazılım Geliştirme",
+      "tip": "Lisans",
+      "puanLink": "/yazilim-gelistirme-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yazilim-gelistirme-icin-kac-net-gerekir",
+      "maasLink": "/yazilim-gelistirme-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 569,
+      "ad": "Yeni Medya",
+      "tip": "Lisans",
+      "puanLink": "/yeni-medya-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yeni-medya-icin-kac-net-gerekir",
+      "maasLink": "/yeni-medya-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 570,
+      "ad": "Yeni Medya ve Gazetecilik (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/yeni-medya-ve-gazetecilik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yeni-medya-ve-gazetecilik-icin-kac-net-gerekir",
+      "maasLink": "/yeni-medya-ve-gazetecilik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 571,
+      "ad": "Yeni Medya ve İletişim",
+      "tip": "Lisans",
+      "puanLink": "/yeni-medya-ve-iletisim-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yeni-medya-ve-iletisim-icin-kac-net-gerekir",
+      "maasLink": "/yeni-medya-ve-iletisim-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 572,
+      "ad": "Yerel Yönetimler",
+      "tip": "Lisans",
+      "puanLink": "/yerel-yonetimler-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yerel-yonetimler-icin-kac-net-gerekir",
+      "maasLink": "/yerel-yonetimler-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 573,
+      "ad": "Yiyecek ve İçecek İşletmeciliği",
+      "tip": "Lisans",
+      "puanLink": "/yiyecek-ve-icecek-isletmeciligi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yiyecek-ve-icecek-isletmeciligi-icin-kac-net-gerekir",
+      "maasLink": "/yiyecek-ve-icecek-isletmeciligi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 574,
+      "ad": "Yönetim Bilimleri Programları",
+      "tip": "Lisans",
+      "puanLink": "/yonetim-bilimleri-programlari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yonetim-bilimleri-programlari-icin-kac-net-gerekir",
+      "maasLink": "/yonetim-bilimleri-programlari-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 575,
+      "ad": "Yunan Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/yunan-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/yunan-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/yunan-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 576,
+      "ad": "Zaza Dili ve Edebiyatı",
+      "tip": "Lisans",
+      "puanLink": "/zaza-dili-ve-edebiyati-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/zaza-dili-ve-edebiyati-icin-kac-net-gerekir",
+      "maasLink": "/zaza-dili-ve-edebiyati-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 577,
+      "ad": "Zeytincilik ve Zeytin İşleme Teknolojisi (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/zeytincilik-ve-zeytin-isleme-teknolojisi-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/zeytincilik-ve-zeytin-isleme-teknolojisi-icin-kac-net-gerekir",
+      "maasLink": "/zeytincilik-ve-zeytin-isleme-teknolojisi-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 578,
+      "ad": "Ziraat Mühendisliği Programları",
+      "tip": "Lisans",
+      "puanLink": "/ziraat-muhendisligi-programlari-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/ziraat-muhendisligi-programlari-icin-kac-net-gerekir",
+      "maasLink": "/ziraat-muhendisligi-programlari-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 579,
+      "ad": "Zootekni",
+      "tip": "Lisans",
+      "puanLink": "/zootekni-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/zootekni-icin-kac-net-gerekir",
+      "maasLink": "/zootekni-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 580,
+      "ad": "İlahiyat (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/ilahiyat-taban-puanlari-ve-basari-siralamalari-2-yillik",
+      "netLink": "/ilahiyat-bolumu-2-yillik-icin-kac-net-gerekir",
+      "maasLink": "/ilahiyat-bolumu-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 581,
+      "ad": "Bankacılık ve Sigortacılık (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/bankacilik-ve-sigortacilik-taban-puanlari-ve-basari-siralamalari-2-yillik",
+      "netLink": "/bankacilik-ve-sigortacilik-icin-kac-net-gerekir-2-yillik",
+      "maasLink": "/bankacilik-ve-sigortacilik-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 582,
+      "ad": "Grafik Tasarımı (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/grafik-tasarimi-taban-puanlari-ve-basari-siralamalari-2-yillik",
+      "netLink": "/grafik-tasarimi-icin-kac-net-gerekir-2-yillik",
+      "maasLink": "/grafik-tasarimi-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 583,
+      "ad": "Halkla İlişkiler ve Tanıtım (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/halkla-iliskiler-ve-tanitim-taban-puanlari-ve-basari-siralamalari-2-yillik",
+      "netLink": "/halkla-iliskiler-ve-tanitim-icin-kac-net-gerekir-2-yillik",
+      "maasLink": "/halkla-iliskiler-ve-tanitim-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 584,
+      "ad": "İnsan Kaynakları Yönetimi (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/insan-kaynaklari-yonetimi-taban-puanlari-ve-basari-siralamalari-2-yillik",
+      "netLink": "/insan-kaynaklari-yonetimi-icin-kac-net-gerekir-2-yillik",
+      "maasLink": "/insan-kaynaklari-yonetimi-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 585,
+      "ad": "İslami İlimler (2 Yıllık)",
+      "tip": "Onlisans",
+      "puanLink": "/islami-ilimler-taban-puanlari-ve-basari-siralamalari-2-yillik",
+      "netLink": "/islami-ilimler-icin-kac-net-gerekir-2-yillik",
+      "maasLink": "/islami-ilimler-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 586,
+      "ad": "Maliye (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/maliye-2-yillik-taban-puanlari-ve-basari-siralamalari",
+      "netLink": "/maliye-icin-kac-net-gerekir-2-yillik",
+      "maasLink": "/maliye-bolumu-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 587,
+      "ad": "Moda Tasarımı (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/moda-tasarimi-taban-puanlari-ve-basari-siralamalari-2-yillik",
+      "netLink": "/moda-tasarimi-icin-kac-net-gerekir-2-yillik",
+      "maasLink": "/moda-tasarimi-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 588,
+      "ad": "Pazarlama (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/pazarlama-taban-puanlari-ve-basari-siralamalari-2-yillik",
+      "netLink": "/pazarlama-icin-kac-net-gerekir-2-yillik",
+      "maasLink": "/pazarlama-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 589,
+      "ad": "Reklamcılık (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/reklamcilik-taban-puanlari-ve-basari-siralamalari-2-yillik",
+      "netLink": "/reklamcilik-icin-kac-net-gerekir-2-yillik",
+      "maasLink": "/reklamcilik-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 590,
+      "ad": "Turizm ve Otel İşletmeciliği (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/turizm-ve-otel-isletmeciligi-taban-puanlari-ve-basari-siralamalari-2-yillik",
+      "netLink": "/turizm-ve-otel-isletmeciligi-icin-kac-net-gerekir-2-yillik",
+      "maasLink": "/turizm-ve-otel-isletmeciligi-2-yillik-nedir-ne-is-yapar-maaslari"
+    },
+    {
+      "id": 591,
+      "ad": "Yerel Yönetimler (2 Yıllık) ",
+      "tip": "Onlisans",
+      "puanLink": "/yerel-yonetimler-taban-puanlari-ve-basari-siralamalari-2-yillik",
+      "netLink": "/yerel-yonetimler-icin-kac-net-gerekir-2-yillik",
+      "maasLink": "/yerel-yonetimler-2-yillik-nedir-ne-is-yapar-maaslari"
+    }
+  ]
